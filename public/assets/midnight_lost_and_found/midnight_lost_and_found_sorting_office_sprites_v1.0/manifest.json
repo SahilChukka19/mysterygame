@@ -1,0 +1,738 @@
+{
+  "pack": "Sorting Office",
+  "collection": "Midnight Lost and Found",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    976,
+    1620
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "sorting_desk",
+      "file": "sprites/01_sorting_desk.png",
+      "width": 231,
+      "height": 235,
+      "pivot_pixels": [
+        115,
+        227
+      ],
+      "source_cell": [
+        0,
+        0,
+        285,
+        281
+      ],
+      "source_trim": [
+        40,
+        45,
+        255,
+        264
+      ],
+      "sha256": "e4c0ed84ba693bdbeb310330664121781a40faf24165b74702f9a455a0a98b26",
+      "atlas_rect": [
+        6,
+        17,
+        231,
+        235
+      ]
+    },
+    {
+      "id": 2,
+      "name": "pigeonhole_cabinet",
+      "file": "sprites/02_pigeonhole_cabinet.png",
+      "width": 177,
+      "height": 246,
+      "pivot_pixels": [
+        88,
+        238
+      ],
+      "source_cell": [
+        285,
+        0,
+        513,
+        278
+      ],
+      "source_trim": [
+        31,
+        34,
+        192,
+        264
+      ],
+      "sha256": "dbeb0bc1bc632df95a96adb4b3b977818333b0fb348142439d4dc91768fddeb1",
+      "atlas_rect": [
+        277,
+        12,
+        177,
+        246
+      ]
+    },
+    {
+      "id": 3,
+      "name": "parcel_shelving",
+      "file": "sprites/03_parcel_shelving.png",
+      "width": 191,
+      "height": 239,
+      "pivot_pixels": [
+        95,
+        231
+      ],
+      "source_cell": [
+        513,
+        0,
+        750,
+        286
+      ],
+      "source_trim": [
+        34,
+        36,
+        209,
+        259
+      ],
+      "sha256": "acdd44b3b4434e5a118721f4d0d6ee71c8904abc5478c898dffee6ec9de7987f",
+      "atlas_rect": [
+        514,
+        15,
+        191,
+        239
+      ]
+    },
+    {
+      "id": 4,
+      "name": "stamping_workbench",
+      "file": "sprites/04_stamping_workbench.png",
+      "width": 221,
+      "height": 236,
+      "pivot_pixels": [
+        110,
+        228
+      ],
+      "source_cell": [
+        750,
+        0,
+        1024,
+        288
+      ],
+      "source_trim": [
+        29,
+        51,
+        234,
+        271
+      ],
+      "sha256": "a353baaa801192574767446066830b96fe38e87407474da5338486325ff3da68",
+      "atlas_rect": [
+        743,
+        17,
+        221,
+        236
+      ]
+    },
+    {
+      "id": 5,
+      "name": "swivel_office_chair",
+      "file": "sprites/05_swivel_office_chair.png",
+      "width": 155,
+      "height": 228,
+      "pivot_pixels": [
+        77,
+        220
+      ],
+      "source_cell": [
+        0,
+        281,
+        260,
+        530
+      ],
+      "source_trim": [
+        70,
+        17,
+        209,
+        229
+      ],
+      "sha256": "f06c13d8f84213a28909144e850ec30db4b90a62cdee81de119d654192fd3f12",
+      "atlas_rect": [
+        44,
+        291,
+        155,
+        228
+      ]
+    },
+    {
+      "id": 6,
+      "name": "paper_trolley",
+      "file": "sprites/06_paper_trolley.png",
+      "width": 187,
+      "height": 235,
+      "pivot_pixels": [
+        93,
+        227
+      ],
+      "source_cell": [
+        260,
+        278,
+        510,
+        531
+      ],
+      "source_trim": [
+        51,
+        14,
+        222,
+        233
+      ],
+      "sha256": "486986e466a35f8d929d36f603b426e4e67200eeac503044d7c27c3d6903cda5",
+      "atlas_rect": [
+        272,
+        287,
+        187,
+        235
+      ]
+    },
+    {
+      "id": 7,
+      "name": "typewriter",
+      "file": "sprites/07_typewriter.png",
+      "width": 212,
+      "height": 207,
+      "pivot_pixels": [
+        106,
+        199
+      ],
+      "source_cell": [
+        510,
+        286,
+        784,
+        524
+      ],
+      "source_trim": [
+        28,
+        27,
+        224,
+        218
+      ],
+      "sha256": "d02c1b8ed9acd71df6dcf3d76d970f15a9929700e9035e0e10d23d9894011187",
+      "atlas_rect": [
+        504,
+        301,
+        212,
+        207
+      ]
+    },
+    {
+      "id": 8,
+      "name": "date_stamp",
+      "file": "sprites/08_date_stamp.png",
+      "width": 142,
+      "height": 222,
+      "pivot_pixels": [
+        71,
+        214
+      ],
+      "source_cell": [
+        784,
+        288,
+        1024,
+        525
+      ],
+      "source_trim": [
+        51,
+        17,
+        177,
+        223
+      ],
+      "sha256": "8b17c04430a8f035b0064ddca4598d15775842e3ae0a36b5494fe03004a03432",
+      "atlas_rect": [
+        783,
+        294,
+        142,
+        222
+      ]
+    },
+    {
+      "id": 9,
+      "name": "ink_pad",
+      "file": "sprites/09_ink_pad.png",
+      "width": 205,
+      "height": 193,
+      "pivot_pixels": [
+        102,
+        185
+      ],
+      "source_cell": [
+        0,
+        530,
+        264,
+        761
+      ],
+      "source_trim": [
+        50,
+        21,
+        239,
+        198
+      ],
+      "sha256": "bd2efb2d96f4e346f1a464297625fdccad57c0a6c2f33c0dd200b6fc95015634",
+      "atlas_rect": [
+        19,
+        578,
+        205,
+        193
+      ]
+    },
+    {
+      "id": 10,
+      "name": "twine_dispenser",
+      "file": "sprites/10_twine_dispenser.png",
+      "width": 208,
+      "height": 190,
+      "pivot_pixels": [
+        104,
+        182
+      ],
+      "source_cell": [
+        264,
+        531,
+        501,
+        738
+      ],
+      "source_trim": [
+        26,
+        20,
+        218,
+        194
+      ],
+      "sha256": "d9674f0c6bf35ac57094483cac7cfe8cff5020ccc74db3c6a7e917b6e16eebfc",
+      "atlas_rect": [
+        262,
+        580,
+        208,
+        190
+      ]
+    },
+    {
+      "id": 11,
+      "name": "blank_claim_form_stack",
+      "file": "sprites/11_blank_claim_form_stack.png",
+      "width": 221,
+      "height": 190,
+      "pivot_pixels": [
+        110,
+        182
+      ],
+      "source_cell": [
+        501,
+        524,
+        744,
+        759
+      ],
+      "source_trim": [
+        18,
+        22,
+        223,
+        196
+      ],
+      "sha256": "0272b098d80e4d714a5b8304ce10f6e1e8b3a0be57c0c057d1b365b143de3aeb",
+      "atlas_rect": [
+        499,
+        580,
+        221,
+        190
+      ]
+    },
+    {
+      "id": 12,
+      "name": "ledger_book",
+      "file": "sprites/12_ledger_book.png",
+      "width": 238,
+      "height": 213,
+      "pivot_pixels": [
+        119,
+        205
+      ],
+      "source_cell": [
+        744,
+        525,
+        1024,
+        750
+      ],
+      "source_trim": [
+        21,
+        13,
+        243,
+        210
+      ],
+      "sha256": "8544c50cc43ff1be91898c87e3e96cfd1c7c4f29b38417612ca399e1cfa0018f",
+      "atlas_rect": [
+        735,
+        568,
+        238,
+        213
+      ]
+    },
+    {
+      "id": 13,
+      "name": "desk_bell",
+      "file": "sprites/13_desk_bell.png",
+      "width": 183,
+      "height": 181,
+      "pivot_pixels": [
+        91,
+        173
+      ],
+      "source_cell": [
+        0,
+        761,
+        261,
+        994
+      ],
+      "source_trim": [
+        48,
+        33,
+        215,
+        198
+      ],
+      "sha256": "9d0e51cff0cbe0cec96a9213d176740212f971894f29d73c9e7b1123a60ddaa6",
+      "atlas_rect": [
+        30,
+        854,
+        183,
+        181
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ink_bottle_quill",
+      "file": "sprites/14_ink_bottle_quill.png",
+      "width": 169,
+      "height": 239,
+      "pivot_pixels": [
+        84,
+        231
+      ],
+      "source_cell": [
+        261,
+        738,
+        488,
+        988
+      ],
+      "source_trim": [
+        45,
+        14,
+        198,
+        237
+      ],
+      "sha256": "07bc710cbd8d0addbd3858e5f0c0b07492faffdb32f55f4cade567fd897d7b91",
+      "atlas_rect": [
+        281,
+        825,
+        169,
+        239
+      ]
+    },
+    {
+      "id": 15,
+      "name": "rubber_stamp_rack",
+      "file": "sprites/15_rubber_stamp_rack.png",
+      "width": 233,
+      "height": 188,
+      "pivot_pixels": [
+        116,
+        180
+      ],
+      "source_cell": [
+        488,
+        759,
+        751,
+        1003
+      ],
+      "source_trim": [
+        28,
+        39,
+        245,
+        211
+      ],
+      "sha256": "1c54a0b513aabfdf9ea71beab7ba266b3bf8bc1515b5a69921e7a29048563d2c",
+      "atlas_rect": [
+        493,
+        851,
+        233,
+        188
+      ]
+    },
+    {
+      "id": 16,
+      "name": "brass_weighing_scale",
+      "file": "sprites/16_brass_weighing_scale.png",
+      "width": 237,
+      "height": 220,
+      "pivot_pixels": [
+        118,
+        212
+      ],
+      "source_cell": [
+        751,
+        750,
+        1024,
+        982
+      ],
+      "source_trim": [
+        18,
+        16,
+        239,
+        220
+      ],
+      "sha256": "dfc584bb950c1900da2f556b9c77e5d7b6280b0fa28d6664f604e34ada1d611f",
+      "atlas_rect": [
+        735,
+        835,
+        237,
+        220
+      ]
+    },
+    {
+      "id": 17,
+      "name": "wire_document_basket",
+      "file": "sprites/17_wire_document_basket.png",
+      "width": 234,
+      "height": 173,
+      "pivot_pixels": [
+        117,
+        165
+      ],
+      "source_cell": [
+        0,
+        994,
+        277,
+        1204
+      ],
+      "source_trim": [
+        36,
+        34,
+        254,
+        191
+      ],
+      "sha256": "d559951ce84da5c2126e95c94d4441a033333f31217467e30985d7c2179dcbea",
+      "atlas_rect": [
+        5,
+        1128,
+        234,
+        173
+      ]
+    },
+    {
+      "id": 18,
+      "name": "canvas_mail_sack",
+      "file": "sprites/18_canvas_mail_sack.png",
+      "width": 178,
+      "height": 227,
+      "pivot_pixels": [
+        89,
+        219
+      ],
+      "source_cell": [
+        277,
+        988,
+        488,
+        1226
+      ],
+      "source_trim": [
+        23,
+        14,
+        185,
+        225
+      ],
+      "sha256": "1a80ce75dc3c43e8854c818e401ab305d639fd07f0e50fe77f5b89b961e9d1cc",
+      "atlas_rect": [
+        277,
+        1101,
+        178,
+        227
+      ]
+    },
+    {
+      "id": 19,
+      "name": "rolled_inventory_chart",
+      "file": "sprites/19_rolled_inventory_chart.png",
+      "width": 244,
+      "height": 163,
+      "pivot_pixels": [
+        122,
+        155
+      ],
+      "source_cell": [
+        488,
+        1003,
+        773,
+        1217
+      ],
+      "source_trim": [
+        27,
+        33,
+        255,
+        180
+      ],
+      "sha256": "cfb0837f47a5c1a5e9560ac418e216c207a3c66fae6c45b6e834ca241288c888",
+      "atlas_rect": [
+        488,
+        1133,
+        244,
+        163
+      ]
+    },
+    {
+      "id": 20,
+      "name": "wall_clock",
+      "file": "sprites/20_wall_clock.png",
+      "width": 179,
+      "height": 228,
+      "pivot_pixels": [
+        89,
+        220
+      ],
+      "source_cell": [
+        773,
+        982,
+        1024,
+        1221
+      ],
+      "source_trim": [
+        32,
+        12,
+        195,
+        224
+      ],
+      "sha256": "c4c769565ffe8d813dc584576a6d23b3a46410a7445506f90ee75a00fca4440b",
+      "atlas_rect": [
+        764,
+        1101,
+        179,
+        228
+      ]
+    },
+    {
+      "id": 21,
+      "name": "oil_desk_lamp",
+      "file": "sprites/21_oil_desk_lamp.png",
+      "width": 147,
+      "height": 270,
+      "pivot_pixels": [
+        73,
+        262
+      ],
+      "source_cell": [
+        0,
+        1204,
+        249,
+        1536
+      ],
+      "source_trim": [
+        79,
+        18,
+        210,
+        272
+      ],
+      "sha256": "1996f4576b294f119a5ac70bc2c257e4dd2a5d7ae377ee57d8c1264b8d9961be",
+      "atlas_rect": [
+        48,
+        1350,
+        147,
+        270
+      ]
+    },
+    {
+      "id": 22,
+      "name": "wooden_step_ladder",
+      "file": "sprites/22_wooden_step_ladder.png",
+      "width": 212,
+      "height": 265,
+      "pivot_pixels": [
+        106,
+        257
+      ],
+      "source_cell": [
+        249,
+        1226,
+        515,
+        1536
+      ],
+      "source_trim": [
+        40,
+        13,
+        236,
+        262
+      ],
+      "sha256": "450e4677d61fc4d62a68337aaa88a8f124a1662d61003d9cabcc85e334879a2e",
+      "atlas_rect": [
+        260,
+        1352,
+        212,
+        265
+      ]
+    },
+    {
+      "id": 23,
+      "name": "key_cabinet",
+      "file": "sprites/23_key_cabinet.png",
+      "width": 205,
+      "height": 235,
+      "pivot_pixels": [
+        102,
+        227
+      ],
+      "source_cell": [
+        515,
+        1217,
+        765,
+        1536
+      ],
+      "source_trim": [
+        30,
+        33,
+        219,
+        252
+      ],
+      "sha256": "8bf162e6472a1aa1c711f023af5986faf5866e675e0e840908e43b29a29f48b5",
+      "atlas_rect": [
+        507,
+        1367,
+        205,
+        235
+      ]
+    },
+    {
+      "id": 24,
+      "name": "blank_notice_easel",
+      "file": "sprites/24_blank_notice_easel.png",
+      "width": 184,
+      "height": 263,
+      "pivot_pixels": [
+        92,
+        255
+      ],
+      "source_cell": [
+        765,
+        1221,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        32,
+        15,
+        200,
+        262
+      ],
+      "sha256": "ee2360f0755d11e2d2013f8614cf842ce93c2d788c167e24e21f688b62be3e08",
+      "atlas_rect": [
+        762,
+        1353,
+        184,
+        263
+      ]
+    }
+  ]
+}

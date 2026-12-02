@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Original asset ZIP archives (extracted into public/assets/midnight_lost_and_found/)
+assets/*.zip
+
+# Environment & editor files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,466 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [
+    {
+      "tile": "wall_accent_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "wall_window_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "wall_doorway_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 5
+    }
+  ],
+  "fixtures": [
+    {
+      "tile": "door_closed_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "corner_pilaster",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_glass_display_cabinet.png",
+      "u": 0.7,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.685714,
+      "screen_anchor": [
+        464,
+        256
+      ]
+    },
+    {
+      "file": "sprites/03_antique_appraisal_desk.png",
+      "u": 0.8,
+      "v": 3.0,
+      "display_width": 125,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.50813,
+      "screen_anchor": [
+        329,
+        330
+      ]
+    },
+    {
+      "file": "sprites/02_secure_deposit_drawers.png",
+      "u": 4.4,
+      "v": 0.75,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.505051,
+      "screen_anchor": [
+        704,
+        373
+      ]
+    },
+    {
+      "file": "sprites/05_curator_stool.png",
+      "u": 0.8,
+      "v": 4.6,
+      "display_width": 62,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.385093,
+      "screen_anchor": [
+        227,
+        381
+      ]
+    },
+    {
+      "file": "sprites/04_velvet_display_table.png",
+      "u": 3.8,
+      "v": 3.0,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.480349,
+      "screen_anchor": [
+        521,
+        426
+      ]
+    },
+    {
+      "file": "sprites/08_sealed_letter_bundle.png",
+      "u": 1.9,
+      "v": 5.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.240741,
+      "screen_anchor": [
+        272,
+        429
+      ]
+    },
+    {
+      "file": "sprites/09_pearl_jewelry_box.png",
+      "u": 5.0,
+      "v": 2.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.242991,
+      "screen_anchor": [
+        662,
+        432
+      ]
+    },
+    {
+      "file": "sprites/06_ornate_standing_mirror.png",
+      "u": 4.8,
+      "v": 4.5,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.288889,
+      "screen_anchor": [
+        489,
+        506
+      ]
+    },
+    {
+      "file": "sprites/10_antique_compass.png",
+      "u": 0.8,
+      "v": 3.08,
+      "display_width": 31,
+      "layer": 2,
+      "lift": 76,
+      "scale": 0.141553,
+      "screen_anchor": [
+        324,
+        256
+      ]
+    },
+    {
+      "file": "sprites/07_silver_pocket_watch.png",
+      "u": 3.5799999999999996,
+      "v": 3.08,
+      "display_width": 28,
+      "layer": 2,
+      "lift": 62,
+      "scale": 0.130233,
+      "screen_anchor": [
+        502,
+        359
+      ]
+    }
+  ],
+  "prop_pack": "midnight_lost_and_found_unclaimed_treasures_sprites",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}

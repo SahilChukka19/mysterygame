@@ -1,0 +1,738 @@
+{
+  "pack": "Forgotten Toys",
+  "collection": "Midnight Lost and Found",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    976,
+    1584
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "toy_repair_workbench",
+      "file": "sprites/01_toy_repair_workbench.png",
+      "width": 229,
+      "height": 259,
+      "pivot_pixels": [
+        114,
+        251
+      ],
+      "source_cell": [
+        0,
+        0,
+        272,
+        284
+      ],
+      "source_trim": [
+        30,
+        27,
+        243,
+        270
+      ],
+      "sha256": "a1e5c13b82bc334d49ea58fdfaaa09f014d72631d81c133c762349e21c6342ca",
+      "atlas_rect": [
+        7,
+        2,
+        229,
+        259
+      ]
+    },
+    {
+      "id": 2,
+      "name": "toy_display_cupboard",
+      "file": "sprites/02_toy_display_cupboard.png",
+      "width": 195,
+      "height": 264,
+      "pivot_pixels": [
+        97,
+        256
+      ],
+      "source_cell": [
+        272,
+        0,
+        509,
+        308
+      ],
+      "source_trim": [
+        29,
+        26,
+        208,
+        274
+      ],
+      "sha256": "2e677a0756c0203e367da8846740b53d4dbc88fd0652c41f73164acc3ae644f3",
+      "atlas_rect": [
+        268,
+        0,
+        195,
+        264
+      ]
+    },
+    {
+      "id": 3,
+      "name": "dollhouse_cabinet",
+      "file": "sprites/03_dollhouse_cabinet.png",
+      "width": 206,
+      "height": 257,
+      "pivot_pixels": [
+        103,
+        249
+      ],
+      "source_cell": [
+        509,
+        0,
+        753,
+        289
+      ],
+      "source_trim": [
+        30,
+        33,
+        220,
+        274
+      ],
+      "sha256": "7ed90efbf8f7b02d0826e49964501326c647ec78abed2da9de03584c2998e27b",
+      "atlas_rect": [
+        507,
+        3,
+        206,
+        257
+      ]
+    },
+    {
+      "id": 4,
+      "name": "wooden_play_table",
+      "file": "sprites/04_wooden_play_table.png",
+      "width": 232,
+      "height": 203,
+      "pivot_pixels": [
+        116,
+        195
+      ],
+      "source_cell": [
+        753,
+        0,
+        1024,
+        283
+      ],
+      "source_trim": [
+        25,
+        82,
+        241,
+        269
+      ],
+      "sha256": "775df1a0de632666e4f51fecbb97296641dfac06d4b02560b8bed98fc9690c0e",
+      "atlas_rect": [
+        738,
+        30,
+        232,
+        203
+      ]
+    },
+    {
+      "id": 5,
+      "name": "child_rocking_chair",
+      "file": "sprites/05_child_rocking_chair.png",
+      "width": 197,
+      "height": 237,
+      "pivot_pixels": [
+        98,
+        229
+      ],
+      "source_cell": [
+        0,
+        284,
+        255,
+        531
+      ],
+      "source_trim": [
+        47,
+        15,
+        228,
+        236
+      ],
+      "sha256": "b1a56ef0681439438dc1e65c5e6784ff46c013497d20363b014c76463d4cd7a5",
+      "atlas_rect": [
+        23,
+        277,
+        197,
+        237
+      ]
+    },
+    {
+      "id": 6,
+      "name": "toy_chest",
+      "file": "sprites/06_toy_chest.png",
+      "width": 218,
+      "height": 186,
+      "pivot_pixels": [
+        109,
+        178
+      ],
+      "source_cell": [
+        255,
+        308,
+        509,
+        548
+      ],
+      "source_trim": [
+        28,
+        35,
+        230,
+        205
+      ],
+      "sha256": "a3078e7be0e46a60c50c717b25c5ecffe162ca12177e702dd90a5902038ee217",
+      "atlas_rect": [
+        257,
+        303,
+        218,
+        186
+      ]
+    },
+    {
+      "id": 7,
+      "name": "patched_teddy_bear",
+      "file": "sprites/07_patched_teddy_bear.png",
+      "width": 207,
+      "height": 236,
+      "pivot_pixels": [
+        103,
+        228
+      ],
+      "source_cell": [
+        509,
+        289,
+        749,
+        540
+      ],
+      "source_trim": [
+        26,
+        15,
+        217,
+        235
+      ],
+      "sha256": "10654721d9124b76e1fac97b7d67d37a3c1e27d5fba5e07f0bd101ca9bb5cd9f",
+      "atlas_rect": [
+        506,
+        278,
+        207,
+        236
+      ]
+    },
+    {
+      "id": 8,
+      "name": "wooden_rocking_horse",
+      "file": "sprites/08_wooden_rocking_horse.png",
+      "width": 243,
+      "height": 240,
+      "pivot_pixels": [
+        121,
+        232
+      ],
+      "source_cell": [
+        749,
+        283,
+        1024,
+        560
+      ],
+      "source_trim": [
+        23,
+        14,
+        250,
+        238
+      ],
+      "sha256": "c91c61f5d527541b99eba1efacda232a7bb1977e6d8db74feca0f1bcbe865f8b",
+      "atlas_rect": [
+        732,
+        276,
+        243,
+        240
+      ]
+    },
+    {
+      "id": 9,
+      "name": "tin_robot",
+      "file": "sprites/09_tin_robot.png",
+      "width": 158,
+      "height": 252,
+      "pivot_pixels": [
+        79,
+        244
+      ],
+      "source_cell": [
+        0,
+        531,
+        241,
+        796
+      ],
+      "source_trim": [
+        49,
+        11,
+        191,
+        247
+      ],
+      "sha256": "9ea16397b5506d4b78ace8d2562204e73ecfabb0ae1271d0e53146a5695ab159",
+      "atlas_rect": [
+        43,
+        534,
+        158,
+        252
+      ]
+    },
+    {
+      "id": 10,
+      "name": "clockwork_duck",
+      "file": "sprites/10_clockwork_duck.png",
+      "width": 201,
+      "height": 200,
+      "pivot_pixels": [
+        100,
+        192
+      ],
+      "source_cell": [
+        241,
+        548,
+        499,
+        793
+      ],
+      "source_trim": [
+        49,
+        35,
+        234,
+        219
+      ],
+      "sha256": "eb44475b180b9d68e78ceeb42a9900333dd5de4cad4d7b62b84fd51dc9a29ec4",
+      "atlas_rect": [
+        265,
+        560,
+        201,
+        200
+      ]
+    },
+    {
+      "id": 11,
+      "name": "doll_carriage",
+      "file": "sprites/11_doll_carriage.png",
+      "width": 233,
+      "height": 235,
+      "pivot_pixels": [
+        116,
+        227
+      ],
+      "source_cell": [
+        499,
+        540,
+        757,
+        785
+      ],
+      "source_trim": [
+        25,
+        16,
+        242,
+        235
+      ],
+      "sha256": "8cb5fd7679f75e5d4c0a5d236de19b449346c693c0be8ab9b65e1b68bb3604ae",
+      "atlas_rect": [
+        493,
+        542,
+        233,
+        235
+      ]
+    },
+    {
+      "id": 12,
+      "name": "wooden_train",
+      "file": "sprites/12_wooden_train.png",
+      "width": 244,
+      "height": 189,
+      "pivot_pixels": [
+        122,
+        181
+      ],
+      "source_cell": [
+        757,
+        560,
+        1024,
+        792
+      ],
+      "source_trim": [
+        16,
+        39,
+        244,
+        212
+      ],
+      "sha256": "20e0147beb56cff3377eacd92468b517629d3182d6c2489127a6bdd3527434a2",
+      "atlas_rect": [
+        732,
+        565,
+        244,
+        189
+      ]
+    },
+    {
+      "id": 13,
+      "name": "spinning_top",
+      "file": "sprites/13_spinning_top.png",
+      "width": 170,
+      "height": 210,
+      "pivot_pixels": [
+        85,
+        202
+      ],
+      "source_cell": [
+        0,
+        796,
+        242,
+        1032
+      ],
+      "source_trim": [
+        43,
+        19,
+        197,
+        213
+      ],
+      "sha256": "368bfe528099b3df80a65eaf17a4a20d31446469e621d0249a09b03dd0bc4d52",
+      "atlas_rect": [
+        37,
+        819,
+        170,
+        210
+      ]
+    },
+    {
+      "id": 14,
+      "name": "jack_in_box_closed",
+      "file": "sprites/14_jack_in_box_closed.png",
+      "width": 216,
+      "height": 195,
+      "pivot_pixels": [
+        108,
+        187
+      ],
+      "source_cell": [
+        242,
+        793,
+        522,
+        1011
+      ],
+      "source_trim": [
+        46,
+        26,
+        246,
+        205
+      ],
+      "sha256": "5ee2bcde9d6c759069f76897f3d6a5deae281df41b8968ecaae2e1281e8abf60",
+      "atlas_rect": [
+        258,
+        826,
+        216,
+        195
+      ]
+    },
+    {
+      "id": 15,
+      "name": "marble_jar",
+      "file": "sprites/15_marble_jar.png",
+      "width": 152,
+      "height": 230,
+      "pivot_pixels": [
+        76,
+        222
+      ],
+      "source_cell": [
+        522,
+        785,
+        744,
+        1034
+      ],
+      "source_trim": [
+        33,
+        10,
+        169,
+        224
+      ],
+      "sha256": "cb18b59618426d9284c6ccb814b6b5ab90d220b90c57dd27717abed8fc6bf090",
+      "atlas_rect": [
+        534,
+        809,
+        152,
+        230
+      ]
+    },
+    {
+      "id": 16,
+      "name": "toy_drum",
+      "file": "sprites/16_toy_drum.png",
+      "width": 213,
+      "height": 209,
+      "pivot_pixels": [
+        106,
+        201
+      ],
+      "source_cell": [
+        744,
+        792,
+        1024,
+        1017
+      ],
+      "source_trim": [
+        53,
+        21,
+        250,
+        214
+      ],
+      "sha256": "e21943bdf7c24404f9a48999fd97979d605ad6a317f5f152d2b1973fae255a27",
+      "atlas_rect": [
+        747,
+        819,
+        213,
+        209
+      ]
+    },
+    {
+      "id": 17,
+      "name": "rag_doll",
+      "file": "sprites/17_rag_doll.png",
+      "width": 216,
+      "height": 237,
+      "pivot_pixels": [
+        108,
+        229
+      ],
+      "source_cell": [
+        0,
+        1032,
+        263,
+        1285
+      ],
+      "source_trim": [
+        34,
+        22,
+        234,
+        243
+      ],
+      "sha256": "f3cab3528e3b1f61225fbfead39596af71b0aefa222b7e8f277a0ae1e8a851ac",
+      "atlas_rect": [
+        14,
+        1069,
+        216,
+        237
+      ]
+    },
+    {
+      "id": 18,
+      "name": "paper_kite",
+      "file": "sprites/18_paper_kite.png",
+      "width": 210,
+      "height": 246,
+      "pivot_pixels": [
+        105,
+        238
+      ],
+      "source_cell": [
+        263,
+        1011,
+        501,
+        1266
+      ],
+      "source_trim": [
+        30,
+        15,
+        224,
+        245
+      ],
+      "sha256": "1ed8159a24b1d24e841531c9d361a550fa4a7e7183846f5403c20ccb01a3d164",
+      "atlas_rect": [
+        261,
+        1065,
+        210,
+        246
+      ]
+    },
+    {
+      "id": 19,
+      "name": "wooden_blocks_pile",
+      "file": "sprites/19_wooden_blocks_pile.png",
+      "width": 232,
+      "height": 202,
+      "pivot_pixels": [
+        116,
+        194
+      ],
+      "source_cell": [
+        501,
+        1034,
+        760,
+        1259
+      ],
+      "source_trim": [
+        14,
+        25,
+        230,
+        211
+      ],
+      "sha256": "b0165c972102371c0c1990e491bbfd81bcb59858d23d8a44e88f0c9b5d64545c",
+      "atlas_rect": [
+        494,
+        1087,
+        232,
+        202
+      ]
+    },
+    {
+      "id": 20,
+      "name": "toy_sailboat",
+      "file": "sprites/20_toy_sailboat.png",
+      "width": 216,
+      "height": 240,
+      "pivot_pixels": [
+        108,
+        232
+      ],
+      "source_cell": [
+        760,
+        1017,
+        1024,
+        1275
+      ],
+      "source_trim": [
+        29,
+        12,
+        229,
+        236
+      ],
+      "sha256": "479c83c77f7f93c36a5a6007da834e58817fb5b5d5db843578a646899a8d5927",
+      "atlas_rect": [
+        746,
+        1068,
+        216,
+        240
+      ]
+    },
+    {
+      "id": 21,
+      "name": "pull_along_rabbit",
+      "file": "sprites/21_pull_along_rabbit.png",
+      "width": 230,
+      "height": 211,
+      "pivot_pixels": [
+        115,
+        203
+      ],
+      "source_cell": [
+        0,
+        1285,
+        276,
+        1536
+      ],
+      "source_trim": [
+        39,
+        12,
+        253,
+        207
+      ],
+      "sha256": "de451626faab05a658b02361f8a6263b6126e225b728b577381a43e03e9a550f",
+      "atlas_rect": [
+        7,
+        1346,
+        230,
+        211
+      ]
+    },
+    {
+      "id": 22,
+      "name": "puppet_theater_box",
+      "file": "sprites/22_puppet_theater_box.png",
+      "width": 202,
+      "height": 249,
+      "pivot_pixels": [
+        101,
+        241
+      ],
+      "source_cell": [
+        276,
+        1266,
+        515,
+        1536
+      ],
+      "source_trim": [
+        24,
+        9,
+        210,
+        242
+      ],
+      "sha256": "09dd01bfcf45906d51f1540e1ef65151a792d400758e8a55c1d077d2fa118e60",
+      "atlas_rect": [
+        265,
+        1327,
+        202,
+        249
+      ]
+    },
+    {
+      "id": 23,
+      "name": "music_box",
+      "file": "sprites/23_music_box.png",
+      "width": 181,
+      "height": 247,
+      "pivot_pixels": [
+        90,
+        239
+      ],
+      "source_cell": [
+        515,
+        1259,
+        740,
+        1536
+      ],
+      "source_trim": [
+        29,
+        15,
+        194,
+        246
+      ],
+      "sha256": "602d1f77337468acfba9b38012f12cc700b1f03f3d89bc95cc5b1b5bbdf0313e",
+      "atlas_rect": [
+        519,
+        1328,
+        181,
+        247
+      ]
+    },
+    {
+      "id": 24,
+      "name": "winding_key_tray",
+      "file": "sprites/24_winding_key_tray.png",
+      "width": 243,
+      "height": 216,
+      "pivot_pixels": [
+        121,
+        208
+      ],
+      "source_cell": [
+        740,
+        1275,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        32,
+        22,
+        259,
+        222
+      ],
+      "sha256": "2ececaee39ee4ed35f539289265a6e390a862735390632c61ffbbf586c53c517",
+      "atlas_rect": [
+        732,
+        1344,
+        243,
+        216
+      ]
+    }
+  ]
+}

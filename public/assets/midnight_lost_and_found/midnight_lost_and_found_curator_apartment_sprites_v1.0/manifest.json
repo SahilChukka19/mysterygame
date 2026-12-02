@@ -1,0 +1,738 @@
+{
+  "pack": "Curator Apartment",
+  "collection": "Midnight Lost and Found",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    1060,
+    1548
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "walnut_bed",
+      "file": "sprites/01_walnut_bed.png",
+      "width": 265,
+      "height": 246,
+      "pivot_pixels": [
+        132,
+        238
+      ],
+      "source_cell": [
+        0,
+        0,
+        301,
+        276
+      ],
+      "source_trim": [
+        33,
+        33,
+        282,
+        263
+      ],
+      "sha256": "d6259f8450b2882c9b7aad5a0c04ed2203da82d2193c1e74e2f6be15a5ad502b",
+      "atlas_rect": [
+        0,
+        6,
+        265,
+        246
+      ]
+    },
+    {
+      "id": 2,
+      "name": "wardrobe",
+      "file": "sprites/02_wardrobe.png",
+      "width": 180,
+      "height": 254,
+      "pivot_pixels": [
+        90,
+        246
+      ],
+      "source_cell": [
+        301,
+        0,
+        527,
+        265
+      ],
+      "source_trim": [
+        20,
+        16,
+        184,
+        254
+      ],
+      "sha256": "02e2254db4c47ada9b730a6095d53f0faa4f0455f82d2efcc3ec2cfb00a696ce",
+      "atlas_rect": [
+        307,
+        2,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 3,
+      "name": "cast_iron_stove",
+      "file": "sprites/03_cast_iron_stove.png",
+      "width": 161,
+      "height": 252,
+      "pivot_pixels": [
+        80,
+        244
+      ],
+      "source_cell": [
+        527,
+        0,
+        746,
+        288
+      ],
+      "source_trim": [
+        44,
+        26,
+        189,
+        262
+      ],
+      "sha256": "1e48380b0765672d208c909e4452718e228276d38abbe0fdb3fb058a46332928",
+      "atlas_rect": [
+        582,
+        3,
+        161,
+        252
+      ]
+    },
+    {
+      "id": 4,
+      "name": "round_supper_table",
+      "file": "sprites/04_round_supper_table.png",
+      "width": 244,
+      "height": 203,
+      "pivot_pixels": [
+        122,
+        195
+      ],
+      "source_cell": [
+        746,
+        0,
+        1024,
+        296
+      ],
+      "source_trim": [
+        30,
+        55,
+        258,
+        242
+      ],
+      "sha256": "63734050c917026c65cdac51675fb2e06ded9dd19bf31a2cab22dfe16595b670",
+      "atlas_rect": [
+        805,
+        27,
+        244,
+        203
+      ]
+    },
+    {
+      "id": 5,
+      "name": "velvet_armchair",
+      "file": "sprites/05_velvet_armchair.png",
+      "width": 199,
+      "height": 238,
+      "pivot_pixels": [
+        99,
+        230
+      ],
+      "source_cell": [
+        0,
+        276,
+        255,
+        528
+      ],
+      "source_trim": [
+        44,
+        13,
+        227,
+        235
+      ],
+      "sha256": "1917fe5323ef9f2d996a5f4dcd3906527492b9308f3f5d07d032a1b89bb27e8b",
+      "atlas_rect": [
+        33,
+        268,
+        199,
+        238
+      ]
+    },
+    {
+      "id": 6,
+      "name": "writing_desk",
+      "file": "sprites/06_writing_desk.png",
+      "width": 218,
+      "height": 249,
+      "pivot_pixels": [
+        109,
+        241
+      ],
+      "source_cell": [
+        255,
+        265,
+        508,
+        548
+      ],
+      "source_trim": [
+        29,
+        10,
+        231,
+        243
+      ],
+      "sha256": "415e95be5a7fd667430d8c75047ed9e6c5265e0e408e7fa79c40130386083e13",
+      "atlas_rect": [
+        288,
+        262,
+        218,
+        249
+      ]
+    },
+    {
+      "id": 7,
+      "name": "ceramic_teapot",
+      "file": "sprites/07_ceramic_teapot.png",
+      "width": 221,
+      "height": 185,
+      "pivot_pixels": [
+        110,
+        177
+      ],
+      "source_cell": [
+        508,
+        288,
+        773,
+        500
+      ],
+      "source_trim": [
+        22,
+        25,
+        227,
+        194
+      ],
+      "sha256": "645d192416bf533842ea6e24445c19e471fbd89044e5dd2b6b936e6b7b0b0121",
+      "atlas_rect": [
+        552,
+        294,
+        221,
+        185
+      ]
+    },
+    {
+      "id": 8,
+      "name": "tea_cup_saucer",
+      "file": "sprites/08_tea_cup_saucer.png",
+      "width": 180,
+      "height": 146,
+      "pivot_pixels": [
+        90,
+        138
+      ],
+      "source_cell": [
+        773,
+        296,
+        1024,
+        512
+      ],
+      "source_trim": [
+        39,
+        53,
+        203,
+        183
+      ],
+      "sha256": "4f421674e639149130a88ff2949277625593cb84de2166cde090c6c9c38ea4f9",
+      "atlas_rect": [
+        837,
+        314,
+        180,
+        146
+      ]
+    },
+    {
+      "id": 9,
+      "name": "patchwork_quilt_chest",
+      "file": "sprites/09_patchwork_quilt_chest.png",
+      "width": 255,
+      "height": 214,
+      "pivot_pixels": [
+        127,
+        206
+      ],
+      "source_cell": [
+        0,
+        528,
+        283,
+        775
+      ],
+      "source_trim": [
+        27,
+        17,
+        266,
+        215
+      ],
+      "sha256": "baef1470d329042efef4511395ba62f94a5f6b399d3b85e95c675fd1e5194ef0",
+      "atlas_rect": [
+        5,
+        538,
+        255,
+        214
+      ]
+    },
+    {
+      "id": 10,
+      "name": "slippers",
+      "file": "sprites/10_slippers.png",
+      "width": 200,
+      "height": 164,
+      "pivot_pixels": [
+        100,
+        156
+      ],
+      "source_cell": [
+        283,
+        548,
+        521,
+        758
+      ],
+      "source_trim": [
+        20,
+        39,
+        204,
+        187
+      ],
+      "sha256": "f959d85929d50f579ad445289571249e773bb8ac0927f8b6d2d53cc51165f382",
+      "atlas_rect": [
+        297,
+        563,
+        200,
+        164
+      ]
+    },
+    {
+      "id": 11,
+      "name": "reading_lamp",
+      "file": "sprites/11_reading_lamp.png",
+      "width": 181,
+      "height": 236,
+      "pivot_pixels": [
+        90,
+        228
+      ],
+      "source_cell": [
+        521,
+        500,
+        759,
+        781
+      ],
+      "source_trim": [
+        35,
+        18,
+        200,
+        238
+      ],
+      "sha256": "72d5498f62a5767cd5219baa37c83700c35a73a9cdcd8d52734825c92ad7ab88",
+      "atlas_rect": [
+        572,
+        527,
+        181,
+        236
+      ]
+    },
+    {
+      "id": 12,
+      "name": "book_stack",
+      "file": "sprites/12_book_stack.png",
+      "width": 211,
+      "height": 204,
+      "pivot_pixels": [
+        105,
+        196
+      ],
+      "source_cell": [
+        759,
+        512,
+        1024,
+        761
+      ],
+      "source_trim": [
+        39,
+        33,
+        234,
+        221
+      ],
+      "sha256": "82751d240f3dee5deec6ebd3e3ec2602a15a63c30d74168f4c3a31230e313f96",
+      "atlas_rect": [
+        822,
+        543,
+        211,
+        204
+      ]
+    },
+    {
+      "id": 13,
+      "name": "cat_basket",
+      "file": "sprites/13_cat_basket.png",
+      "width": 230,
+      "height": 186,
+      "pivot_pixels": [
+        115,
+        178
+      ],
+      "source_cell": [
+        0,
+        775,
+        267,
+        996
+      ],
+      "source_trim": [
+        31,
+        33,
+        245,
+        203
+      ],
+      "sha256": "f8c7792357a1aeafca428ce80d469de57edba95afc73b874b045d590b64d22be",
+      "atlas_rect": [
+        17,
+        810,
+        230,
+        186
+      ]
+    },
+    {
+      "id": 14,
+      "name": "small_fern",
+      "file": "sprites/14_small_fern.png",
+      "width": 208,
+      "height": 215,
+      "pivot_pixels": [
+        104,
+        207
+      ],
+      "source_cell": [
+        267,
+        758,
+        504,
+        992
+      ],
+      "source_trim": [
+        24,
+        24,
+        216,
+        223
+      ],
+      "sha256": "04dea4483b08c3d57f98d700b8b8783cad8fb50593b1da373694263ebc9efb3d",
+      "atlas_rect": [
+        293,
+        795,
+        208,
+        215
+      ]
+    },
+    {
+      "id": 15,
+      "name": "bread_board",
+      "file": "sprites/15_bread_board.png",
+      "width": 240,
+      "height": 165,
+      "pivot_pixels": [
+        120,
+        157
+      ],
+      "source_cell": [
+        504,
+        781,
+        769,
+        1001
+      ],
+      "source_trim": [
+        21,
+        44,
+        245,
+        193
+      ],
+      "sha256": "249b15860a675a83d47fd27d204b1a6a0307688ffda6a901270f0b99e2ac43f3",
+      "atlas_rect": [
+        542,
+        820,
+        240,
+        165
+      ]
+    },
+    {
+      "id": 16,
+      "name": "soup_pot",
+      "file": "sprites/16_soup_pot.png",
+      "width": 225,
+      "height": 198,
+      "pivot_pixels": [
+        112,
+        190
+      ],
+      "source_cell": [
+        769,
+        761,
+        1024,
+        986
+      ],
+      "source_trim": [
+        20,
+        29,
+        229,
+        211
+      ],
+      "sha256": "71d0cb354a4da91eca1e32a30cbb6a653194dc1083678d235172ed6b4cf9f960",
+      "atlas_rect": [
+        815,
+        804,
+        225,
+        198
+      ]
+    },
+    {
+      "id": 17,
+      "name": "folding_screen",
+      "file": "sprites/17_folding_screen.png",
+      "width": 228,
+      "height": 238,
+      "pivot_pixels": [
+        114,
+        230
+      ],
+      "source_cell": [
+        0,
+        996,
+        286,
+        1250
+      ],
+      "source_trim": [
+        32,
+        18,
+        244,
+        240
+      ],
+      "sha256": "8f35815ebf6f6c2d58f700778fa87ff9a895b36b03712145849f037600a73295",
+      "atlas_rect": [
+        18,
+        1042,
+        228,
+        238
+      ]
+    },
+    {
+      "id": 18,
+      "name": "coat_stand",
+      "file": "sprites/18_coat_stand.png",
+      "width": 120,
+      "height": 252,
+      "pivot_pixels": [
+        60,
+        244
+      ],
+      "source_cell": [
+        286,
+        992,
+        488,
+        1266
+      ],
+      "source_trim": [
+        43,
+        11,
+        147,
+        247
+      ],
+      "sha256": "001e4b2344527500410dc98c686e497ffdf2e82ba429586b40df5a3aee8188e6",
+      "atlas_rect": [
+        337,
+        1035,
+        120,
+        252
+      ]
+    },
+    {
+      "id": 19,
+      "name": "mantel_clock",
+      "file": "sprites/19_mantel_clock.png",
+      "width": 195,
+      "height": 226,
+      "pivot_pixels": [
+        97,
+        218
+      ],
+      "source_cell": [
+        488,
+        1001,
+        759,
+        1245
+      ],
+      "source_trim": [
+        55,
+        27,
+        234,
+        237
+      ],
+      "sha256": "89a25595c521753dca7b9944906fe7ad2e0be134c23e65b7c55e01589f578113",
+      "atlas_rect": [
+        565,
+        1048,
+        195,
+        226
+      ]
+    },
+    {
+      "id": 20,
+      "name": "framed_station_portrait",
+      "file": "sprites/20_framed_station_portrait.png",
+      "width": 208,
+      "height": 253,
+      "pivot_pixels": [
+        104,
+        245
+      ],
+      "source_cell": [
+        759,
+        986,
+        1024,
+        1254
+      ],
+      "source_trim": [
+        38,
+        16,
+        230,
+        253
+      ],
+      "sha256": "a3bd7d5740cdc84d47655aea5c43f18c85dd998300b17fb66710457da2986c57",
+      "atlas_rect": [
+        823,
+        1034,
+        208,
+        253
+      ]
+    },
+    {
+      "id": 21,
+      "name": "knitting_basket",
+      "file": "sprites/21_knitting_basket.png",
+      "width": 254,
+      "height": 241,
+      "pivot_pixels": [
+        127,
+        233
+      ],
+      "source_cell": [
+        0,
+        1250,
+        279,
+        1536
+      ],
+      "source_trim": [
+        26,
+        13,
+        264,
+        238
+      ],
+      "sha256": "1d6ec282c2132aacbdbd239f1022f08a120d73b66698ad534e6e8e8e467e3287",
+      "atlas_rect": [
+        5,
+        1298,
+        254,
+        241
+      ]
+    },
+    {
+      "id": 22,
+      "name": "watering_jug",
+      "file": "sprites/22_watering_jug.png",
+      "width": 202,
+      "height": 190,
+      "pivot_pixels": [
+        101,
+        182
+      ],
+      "source_cell": [
+        279,
+        1266,
+        513,
+        1536
+      ],
+      "source_trim": [
+        16,
+        28,
+        202,
+        202
+      ],
+      "sha256": "9a6500107ee9eb277b24a6dcd18ded1683d1324b1e67a3cd7c9641640e5d866a",
+      "atlas_rect": [
+        296,
+        1324,
+        202,
+        190
+      ]
+    },
+    {
+      "id": 23,
+      "name": "bedside_cabinet",
+      "file": "sprites/23_bedside_cabinet.png",
+      "width": 186,
+      "height": 258,
+      "pivot_pixels": [
+        93,
+        250
+      ],
+      "source_cell": [
+        513,
+        1245,
+        741,
+        1536
+      ],
+      "source_trim": [
+        31,
+        8,
+        201,
+        250
+      ],
+      "sha256": "d8b584bb050ff41900f4aca29036f540b0193f83e0e96c0a824bc23df50bea2b",
+      "atlas_rect": [
+        569,
+        1290,
+        186,
+        258
+      ]
+    },
+    {
+      "id": 24,
+      "name": "travel_memory_shelf",
+      "file": "sprites/24_travel_memory_shelf.png",
+      "width": 250,
+      "height": 242,
+      "pivot_pixels": [
+        125,
+        234
+      ],
+      "source_cell": [
+        741,
+        1254,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        27,
+        15,
+        261,
+        241
+      ],
+      "sha256": "11759bf64b62a5a548adb5d6d013d8541f850997e6db4dcda6c49afbfe73ee9f",
+      "atlas_rect": [
+        802,
+        1298,
+        250,
+        242
+      ]
+    }
+  ]
+}

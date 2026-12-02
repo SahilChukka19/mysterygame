@@ -1,0 +1,738 @@
+{
+  "pack": "Unclaimed Treasures",
+  "collection": "Midnight Lost and Found",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    992,
+    1566
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "glass_display_cabinet",
+      "file": "sprites/01_glass_display_cabinet.png",
+      "width": 175,
+      "height": 253,
+      "pivot_pixels": [
+        87,
+        245
+      ],
+      "source_cell": [
+        0,
+        0,
+        247,
+        289
+      ],
+      "source_trim": [
+        51,
+        32,
+        210,
+        269
+      ],
+      "sha256": "7f3a29c0291c534092d78cd99686460b227e5c6dbbf7d083c9826848aa2e602b",
+      "atlas_rect": [
+        36,
+        4,
+        175,
+        253
+      ]
+    },
+    {
+      "id": 2,
+      "name": "secure_deposit_drawers",
+      "file": "sprites/02_secure_deposit_drawers.png",
+      "width": 198,
+      "height": 226,
+      "pivot_pixels": [
+        99,
+        218
+      ],
+      "source_cell": [
+        247,
+        0,
+        492,
+        257
+      ],
+      "source_trim": [
+        36,
+        41,
+        218,
+        251
+      ],
+      "sha256": "f533ff52403ce3bd4a848663ebfbd69f90443b7003b9983c2b073f8bc385c0c0",
+      "atlas_rect": [
+        273,
+        17,
+        198,
+        226
+      ]
+    },
+    {
+      "id": 3,
+      "name": "antique_appraisal_desk",
+      "file": "sprites/03_antique_appraisal_desk.png",
+      "width": 246,
+      "height": 229,
+      "pivot_pixels": [
+        123,
+        221
+      ],
+      "source_cell": [
+        492,
+        0,
+        766,
+        279
+      ],
+      "source_trim": [
+        27,
+        42,
+        257,
+        255
+      ],
+      "sha256": "2dcca477ab6defecbbbc69a1daa2b4a154fd19800f24ba849373d3db468d587f",
+      "atlas_rect": [
+        497,
+        16,
+        246,
+        229
+      ]
+    },
+    {
+      "id": 4,
+      "name": "velvet_display_table",
+      "file": "sprites/04_velvet_display_table.png",
+      "width": 229,
+      "height": 200,
+      "pivot_pixels": [
+        114,
+        192
+      ],
+      "source_cell": [
+        766,
+        0,
+        1024,
+        287
+      ],
+      "source_trim": [
+        18,
+        70,
+        231,
+        254
+      ],
+      "sha256": "d255cdfb084cc9fb42a1a12eeb8b22039aad394b320a36c80da8ecc599dcee4e",
+      "atlas_rect": [
+        753,
+        30,
+        229,
+        200
+      ]
+    },
+    {
+      "id": 5,
+      "name": "curator_stool",
+      "file": "sprites/05_curator_stool.png",
+      "width": 161,
+      "height": 210,
+      "pivot_pixels": [
+        80,
+        202
+      ],
+      "source_cell": [
+        0,
+        289,
+        255,
+        525
+      ],
+      "source_trim": [
+        60,
+        19,
+        205,
+        213
+      ],
+      "sha256": "d7408f9a437bc9b71f451287720bd47192409019274c479a3d3183b27fb627d4",
+      "atlas_rect": [
+        43,
+        286,
+        161,
+        210
+      ]
+    },
+    {
+      "id": 6,
+      "name": "ornate_standing_mirror",
+      "file": "sprites/06_ornate_standing_mirror.png",
+      "width": 180,
+      "height": 261,
+      "pivot_pixels": [
+        90,
+        253
+      ],
+      "source_cell": [
+        255,
+        257,
+        504,
+        523
+      ],
+      "source_trim": [
+        51,
+        7,
+        215,
+        252
+      ],
+      "sha256": "4e7f8fccd8c1cf1fd02a469ebdcd75aeebc9ea422aa0dda8f8cbe14a079c98a1",
+      "atlas_rect": [
+        282,
+        261,
+        180,
+        261
+      ]
+    },
+    {
+      "id": 7,
+      "name": "silver_pocket_watch",
+      "file": "sprites/07_silver_pocket_watch.png",
+      "width": 215,
+      "height": 206,
+      "pivot_pixels": [
+        107,
+        198
+      ],
+      "source_cell": [
+        504,
+        279,
+        766,
+        519
+      ],
+      "source_trim": [
+        36,
+        25,
+        235,
+        215
+      ],
+      "sha256": "9dfac67dfae63f6281666a4cc96ac99563651e61f34b79880ac9a8f26e5a4067",
+      "atlas_rect": [
+        512,
+        288,
+        215,
+        206
+      ]
+    },
+    {
+      "id": 8,
+      "name": "sealed_letter_bundle",
+      "file": "sprites/08_sealed_letter_bundle.png",
+      "width": 216,
+      "height": 164,
+      "pivot_pixels": [
+        108,
+        156
+      ],
+      "source_cell": [
+        766,
+        287,
+        1024,
+        494
+      ],
+      "source_trim": [
+        27,
+        33,
+        227,
+        181
+      ],
+      "sha256": "447a936c4384575ec4aa1b1c620621d0adb439c5779a5d0a2010008bcd0f1415",
+      "atlas_rect": [
+        760,
+        309,
+        216,
+        164
+      ]
+    },
+    {
+      "id": 9,
+      "name": "pearl_jewelry_box",
+      "file": "sprites/09_pearl_jewelry_box.png",
+      "width": 214,
+      "height": 206,
+      "pivot_pixels": [
+        107,
+        198
+      ],
+      "source_cell": [
+        0,
+        525,
+        266,
+        772
+      ],
+      "source_trim": [
+        41,
+        24,
+        239,
+        214
+      ],
+      "sha256": "ef0e173837d8cf6e2bc608ac17e8db814e7740571a8931c376b3ae7a9cceeac1",
+      "atlas_rect": [
+        17,
+        549,
+        214,
+        206
+      ]
+    },
+    {
+      "id": 10,
+      "name": "antique_compass",
+      "file": "sprites/10_antique_compass.png",
+      "width": 219,
+      "height": 225,
+      "pivot_pixels": [
+        109,
+        217
+      ],
+      "source_cell": [
+        266,
+        523,
+        514,
+        768
+      ],
+      "source_trim": [
+        27,
+        14,
+        230,
+        223
+      ],
+      "sha256": "610b138381dd8077b6e80b394d8cb25b91fb76fee6a766281119df823f9a61b8",
+      "atlas_rect": [
+        262,
+        540,
+        219,
+        225
+      ]
+    },
+    {
+      "id": 11,
+      "name": "carved_ivory_colored_fan",
+      "file": "sprites/11_carved_ivory_colored_fan.png",
+      "width": 248,
+      "height": 219,
+      "pivot_pixels": [
+        124,
+        211
+      ],
+      "source_cell": [
+        514,
+        519,
+        805,
+        757
+      ],
+      "source_trim": [
+        18,
+        27,
+        250,
+        230
+      ],
+      "sha256": "f18839ab1e7d36fe57956a3119fd566840a859e997c34b13df58d210c09fb88b",
+      "atlas_rect": [
+        496,
+        543,
+        248,
+        219
+      ]
+    },
+    {
+      "id": 12,
+      "name": "crystal_decanter",
+      "file": "sprites/12_crystal_decanter.png",
+      "width": 128,
+      "height": 240,
+      "pivot_pixels": [
+        64,
+        232
+      ],
+      "source_cell": [
+        805,
+        494,
+        1024,
+        764
+      ],
+      "source_trim": [
+        43,
+        25,
+        155,
+        249
+      ],
+      "sha256": "b6353a1ca8b3fa2cd7f209260e6a24a7df6cdd8b11703157e6e9af8116d264e1",
+      "atlas_rect": [
+        804,
+        532,
+        128,
+        240
+      ]
+    },
+    {
+      "id": 13,
+      "name": "golden_spectacle_case",
+      "file": "sprites/13_golden_spectacle_case.png",
+      "width": 227,
+      "height": 195,
+      "pivot_pixels": [
+        113,
+        187
+      ],
+      "source_cell": [
+        0,
+        772,
+        271,
+        1011
+      ],
+      "source_trim": [
+        39,
+        31,
+        250,
+        210
+      ],
+      "sha256": "f7bb6c39852184a1591d650cb4050d36f7ca6827775a2e898925b6eed03744b5",
+      "atlas_rect": [
+        10,
+        816,
+        227,
+        195
+      ]
+    },
+    {
+      "id": 14,
+      "name": "brass_telescope",
+      "file": "sprites/14_brass_telescope.png",
+      "width": 231,
+      "height": 201,
+      "pivot_pixels": [
+        115,
+        193
+      ],
+      "source_cell": [
+        271,
+        768,
+        540,
+        992
+      ],
+      "source_trim": [
+        22,
+        23,
+        237,
+        208
+      ],
+      "sha256": "01f697e56465d14ea8b5f2f8155cc168e6a77bc0cc43ecda320da2c49fac7341",
+      "atlas_rect": [
+        256,
+        813,
+        231,
+        201
+      ]
+    },
+    {
+      "id": 15,
+      "name": "framed_miniature_portrait",
+      "file": "sprites/15_framed_miniature_portrait.png",
+      "width": 169,
+      "height": 249,
+      "pivot_pixels": [
+        84,
+        241
+      ],
+      "source_cell": [
+        540,
+        757,
+        773,
+        1013
+      ],
+      "source_trim": [
+        34,
+        10,
+        187,
+        243
+      ],
+      "sha256": "21fa9e6a9550a2d27ac3d5d085730fed35e6c846c09ab078c4a07aee872efa5c",
+      "atlas_rect": [
+        535,
+        789,
+        169,
+        249
+      ]
+    },
+    {
+      "id": 16,
+      "name": "ceramic_lucky_cat",
+      "file": "sprites/16_ceramic_lucky_cat.png",
+      "width": 168,
+      "height": 214,
+      "pivot_pixels": [
+        84,
+        206
+      ],
+      "source_cell": [
+        773,
+        764,
+        1024,
+        995
+      ],
+      "source_trim": [
+        47,
+        22,
+        199,
+        220
+      ],
+      "sha256": "3d8902ec009a02de5e8a32153fc54796dacff660e9e190719eb05dbbd56751b4",
+      "atlas_rect": [
+        784,
+        806,
+        168,
+        214
+      ]
+    },
+    {
+      "id": 17,
+      "name": "ornate_hand_bell",
+      "file": "sprites/17_ornate_hand_bell.png",
+      "width": 190,
+      "height": 207,
+      "pivot_pixels": [
+        95,
+        199
+      ],
+      "source_cell": [
+        0,
+        1011,
+        272,
+        1252
+      ],
+      "source_trim": [
+        47,
+        29,
+        221,
+        220
+      ],
+      "sha256": "4f12f702aa617475e33e3929aa6a4dca811b7183535117d00c3376cd8e9a3e5c",
+      "atlas_rect": [
+        29,
+        1071,
+        190,
+        207
+      ]
+    },
+    {
+      "id": 18,
+      "name": "antique_hourglass",
+      "file": "sprites/18_antique_hourglass.png",
+      "width": 146,
+      "height": 246,
+      "pivot_pixels": [
+        73,
+        238
+      ],
+      "source_cell": [
+        272,
+        992,
+        514,
+        1257
+      ],
+      "source_trim": [
+        51,
+        16,
+        181,
+        246
+      ],
+      "sha256": "97efdf4849f3866eeffdbcbe3c73b71c90f1cc646da73ce31281ce9c43cf1f2f",
+      "atlas_rect": [
+        299,
+        1051,
+        146,
+        246
+      ]
+    },
+    {
+      "id": 19,
+      "name": "sealed_perfume_bottle",
+      "file": "sprites/19_sealed_perfume_bottle.png",
+      "width": 147,
+      "height": 228,
+      "pivot_pixels": [
+        73,
+        220
+      ],
+      "source_cell": [
+        514,
+        1013,
+        760,
+        1260
+      ],
+      "source_trim": [
+        63,
+        14,
+        194,
+        226
+      ],
+      "sha256": "f8119251d7de8d511a6cc6d9e470a410cb656145b04a7a67dca7c6bce844d5ef",
+      "atlas_rect": [
+        546,
+        1060,
+        147,
+        228
+      ]
+    },
+    {
+      "id": 20,
+      "name": "silver_candelabra",
+      "file": "sprites/20_silver_candelabra.png",
+      "width": 185,
+      "height": 247,
+      "pivot_pixels": [
+        92,
+        239
+      ],
+      "source_cell": [
+        760,
+        995,
+        1024,
+        1256
+      ],
+      "source_trim": [
+        53,
+        11,
+        222,
+        242
+      ],
+      "sha256": "081950f9ef47605aa9bb11e849c822b56671265eb119d42134f6e183d9e5935f",
+      "atlas_rect": [
+        775,
+        1051,
+        185,
+        247
+      ]
+    },
+    {
+      "id": 21,
+      "name": "travel_chess_set",
+      "file": "sprites/21_travel_chess_set.png",
+      "width": 243,
+      "height": 220,
+      "pivot_pixels": [
+        121,
+        212
+      ],
+      "source_cell": [
+        0,
+        1252,
+        275,
+        1536
+      ],
+      "source_trim": [
+        28,
+        20,
+        255,
+        224
+      ],
+      "sha256": "6c38b20bd430d7522770ff3cf64332e0785b2bc9c816651b60357bb8792b93fb",
+      "atlas_rect": [
+        2,
+        1325,
+        243,
+        220
+      ]
+    },
+    {
+      "id": 22,
+      "name": "embroidered_purse",
+      "file": "sprites/22_embroidered_purse.png",
+      "width": 210,
+      "height": 224,
+      "pivot_pixels": [
+        105,
+        216
+      ],
+      "source_cell": [
+        275,
+        1257,
+        515,
+        1536
+      ],
+      "source_trim": [
+        18,
+        19,
+        212,
+        227
+      ],
+      "sha256": "6ee6db29c489525d6d1f3c25a34d9c179a98f9ca33aa4288d888958286b1f313",
+      "atlas_rect": [
+        267,
+        1323,
+        210,
+        224
+      ]
+    },
+    {
+      "id": 23,
+      "name": "rare_shell_display",
+      "file": "sprites/23_rare_shell_display.png",
+      "width": 207,
+      "height": 222,
+      "pivot_pixels": [
+        103,
+        214
+      ],
+      "source_cell": [
+        515,
+        1260,
+        759,
+        1536
+      ],
+      "source_trim": [
+        28,
+        22,
+        219,
+        228
+      ],
+      "sha256": "8d9f1dd1a4c0a34ee96788cd2735cf879d1791f32715ed97a54f031a0807bd85",
+      "atlas_rect": [
+        516,
+        1324,
+        207,
+        222
+      ]
+    },
+    {
+      "id": 24,
+      "name": "locked_book",
+      "file": "sprites/24_locked_book.png",
+      "width": 230,
+      "height": 228,
+      "pivot_pixels": [
+        115,
+        220
+      ],
+      "source_cell": [
+        759,
+        1256,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        26,
+        20,
+        240,
+        232
+      ],
+      "sha256": "bb769a3aec1c7e532ca79321ce7d407d8b6531b3077bc300d6f754b700482f70",
+      "atlas_rect": [
+        753,
+        1321,
+        230,
+        228
+      ]
+    }
+  ]
+}

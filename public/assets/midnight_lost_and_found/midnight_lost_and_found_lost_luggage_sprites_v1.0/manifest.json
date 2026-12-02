@@ -1,0 +1,738 @@
+{
+  "pack": "Lost Luggage",
+  "collection": "Midnight Lost and Found",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    1088,
+    1572
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "luggage_sorting_counter",
+      "file": "sprites/01_luggage_sorting_counter.png",
+      "width": 231,
+      "height": 236,
+      "pivot_pixels": [
+        115,
+        228
+      ],
+      "source_cell": [
+        0,
+        0,
+        279,
+        299
+      ],
+      "source_trim": [
+        38,
+        55,
+        253,
+        275
+      ],
+      "sha256": "6958d297f139beae7015176f9ea814dec47dc039961212cbbce966fd2bb9f705",
+      "atlas_rect": [
+        20,
+        13,
+        231,
+        236
+      ]
+    },
+    {
+      "id": 2,
+      "name": "brass_luggage_trolley",
+      "file": "sprites/02_brass_luggage_trolley.png",
+      "width": 170,
+      "height": 253,
+      "pivot_pixels": [
+        85,
+        245
+      ],
+      "source_cell": [
+        279,
+        0,
+        496,
+        281
+      ],
+      "source_trim": [
+        27,
+        33,
+        181,
+        270
+      ],
+      "sha256": "8eec3426e0e7ab20da50ab50429859cd00a1a509216a2f9f0fca16e0d2ae1483",
+      "atlas_rect": [
+        323,
+        4,
+        170,
+        253
+      ]
+    },
+    {
+      "id": 3,
+      "name": "stacked_suitcase_cabinet",
+      "file": "sprites/03_stacked_suitcase_cabinet.png",
+      "width": 206,
+      "height": 240,
+      "pivot_pixels": [
+        103,
+        232
+      ],
+      "source_cell": [
+        496,
+        0,
+        745,
+        306
+      ],
+      "source_trim": [
+        37,
+        47,
+        227,
+        271
+      ],
+      "sha256": "e900d28dedbb900e423470dbb6e359ec462dc3fb76ce002112fa333bc9e62445",
+      "atlas_rect": [
+        577,
+        11,
+        206,
+        240
+      ]
+    },
+    {
+      "id": 4,
+      "name": "leather_trunk_table",
+      "file": "sprites/04_leather_trunk_table.png",
+      "width": 238,
+      "height": 200,
+      "pivot_pixels": [
+        119,
+        192
+      ],
+      "source_cell": [
+        745,
+        0,
+        1024,
+        298
+      ],
+      "source_trim": [
+        23,
+        86,
+        245,
+        270
+      ],
+      "sha256": "caf7301ddb2a994d81785ad8b589f76c93593346c11f30923ee2dae2e16243ef",
+      "atlas_rect": [
+        833,
+        31,
+        238,
+        200
+      ]
+    },
+    {
+      "id": 5,
+      "name": "porter_stool",
+      "file": "sprites/05_porter_stool.png",
+      "width": 157,
+      "height": 207,
+      "pivot_pixels": [
+        78,
+        199
+      ],
+      "source_cell": [
+        0,
+        299,
+        257,
+        542
+      ],
+      "source_trim": [
+        64,
+        24,
+        205,
+        215
+      ],
+      "sha256": "74ba9a8e9ab54600f5c783874a8a8dfd85754c2bfbddc010db0ba881279b6e38",
+      "atlas_rect": [
+        57,
+        289,
+        157,
+        207
+      ]
+    },
+    {
+      "id": 6,
+      "name": "umbrella_stand",
+      "file": "sprites/06_umbrella_stand.png",
+      "width": 148,
+      "height": 249,
+      "pivot_pixels": [
+        74,
+        241
+      ],
+      "source_cell": [
+        257,
+        281,
+        490,
+        541
+      ],
+      "source_trim": [
+        52,
+        11,
+        184,
+        244
+      ],
+      "sha256": "78aba1e39d2a58c071ced3833b87d42e77c46b512354c24c0e818fbad9f61bd1",
+      "atlas_rect": [
+        334,
+        268,
+        148,
+        249
+      ]
+    },
+    {
+      "id": 7,
+      "name": "round_hatbox",
+      "file": "sprites/07_round_hatbox.png",
+      "width": 187,
+      "height": 189,
+      "pivot_pixels": [
+        93,
+        181
+      ],
+      "source_cell": [
+        490,
+        306,
+        743,
+        539
+      ],
+      "source_trim": [
+        48,
+        34,
+        219,
+        207
+      ],
+      "sha256": "50722bc71397db0ba5648f92438b9bc73027c46679e58b8bbf24bfd2cdbf826f",
+      "atlas_rect": [
+        586,
+        298,
+        187,
+        189
+      ]
+    },
+    {
+      "id": 8,
+      "name": "wicker_travel_basket",
+      "file": "sprites/08_wicker_travel_basket.png",
+      "width": 223,
+      "height": 215,
+      "pivot_pixels": [
+        111,
+        207
+      ],
+      "source_cell": [
+        743,
+        298,
+        1024,
+        549
+      ],
+      "source_trim": [
+        34,
+        27,
+        241,
+        226
+      ],
+      "sha256": "1fd555fc64f5a0f2811b147782925b2cd5ac8236826e50a65115504ad3519b62",
+      "atlas_rect": [
+        840,
+        285,
+        223,
+        215
+      ]
+    },
+    {
+      "id": 9,
+      "name": "leather_suitcase",
+      "file": "sprites/09_leather_suitcase.png",
+      "width": 214,
+      "height": 201,
+      "pivot_pixels": [
+        107,
+        193
+      ],
+      "source_cell": [
+        0,
+        542,
+        252,
+        767
+      ],
+      "source_trim": [
+        39,
+        29,
+        237,
+        214
+      ],
+      "sha256": "2b6f9a27435a4905b8728fb3d4522bfbbd45b65baf473e368a9c609320cff2b1",
+      "atlas_rect": [
+        29,
+        554,
+        214,
+        201
+      ]
+    },
+    {
+      "id": 10,
+      "name": "steamer_trunk",
+      "file": "sprites/10_steamer_trunk.png",
+      "width": 249,
+      "height": 219,
+      "pivot_pixels": [
+        124,
+        211
+      ],
+      "source_cell": [
+        252,
+        541,
+        516,
+        779
+      ],
+      "source_trim": [
+        18,
+        16,
+        251,
+        219
+      ],
+      "sha256": "77c4450d2830fd8a666072c4f97bb26343557df84ffcfc8f7dcf4e4f06f9aacf",
+      "atlas_rect": [
+        283,
+        545,
+        249,
+        219
+      ]
+    },
+    {
+      "id": 11,
+      "name": "patched_duffel",
+      "file": "sprites/11_patched_duffel.png",
+      "width": 245,
+      "height": 207,
+      "pivot_pixels": [
+        122,
+        199
+      ],
+      "source_cell": [
+        516,
+        539,
+        772,
+        781
+      ],
+      "source_trim": [
+        14,
+        25,
+        243,
+        216
+      ],
+      "sha256": "6d011a6d62397b9e6025c9eec269764d4f31cdf966f83b14979c3eea5e9d3879",
+      "atlas_rect": [
+        557,
+        551,
+        245,
+        207
+      ]
+    },
+    {
+      "id": 12,
+      "name": "violin_case",
+      "file": "sprites/12_violin_case.png",
+      "width": 224,
+      "height": 188,
+      "pivot_pixels": [
+        112,
+        180
+      ],
+      "source_cell": [
+        772,
+        549,
+        1024,
+        779
+      ],
+      "source_trim": [
+        14,
+        28,
+        222,
+        200
+      ],
+      "sha256": "854828ef005b4ea4b57f83907930a018fdc8591af0839487c6589802e25e6d52",
+      "atlas_rect": [
+        840,
+        561,
+        224,
+        188
+      ]
+    },
+    {
+      "id": 13,
+      "name": "birdcage_suitcase",
+      "file": "sprites/13_birdcage_suitcase.png",
+      "width": 185,
+      "height": 225,
+      "pivot_pixels": [
+        92,
+        217
+      ],
+      "source_cell": [
+        0,
+        767,
+        237,
+        1014
+      ],
+      "source_trim": [
+        51,
+        12,
+        220,
+        221
+      ],
+      "sha256": "15b56cd7661976a6b76355d6e5c3bd27c5cdaa201f4b89825216f71241ded92c",
+      "atlas_rect": [
+        43,
+        804,
+        185,
+        225
+      ]
+    },
+    {
+      "id": 14,
+      "name": "key_tray",
+      "file": "sprites/14_key_tray.png",
+      "width": 272,
+      "height": 193,
+      "pivot_pixels": [
+        136,
+        185
+      ],
+      "source_cell": [
+        237,
+        779,
+        525,
+        996
+      ],
+      "source_trim": [
+        19,
+        20,
+        275,
+        197
+      ],
+      "sha256": "cbdcf14597e69a614b449c850132f8d0176413d8667ce9db575861aceb65611a",
+      "atlas_rect": [
+        272,
+        820,
+        272,
+        193
+      ]
+    },
+    {
+      "id": 15,
+      "name": "luggage_tag_bundle",
+      "file": "sprites/15_luggage_tag_bundle.png",
+      "width": 213,
+      "height": 187,
+      "pivot_pixels": [
+        106,
+        179
+      ],
+      "source_cell": [
+        525,
+        781,
+        752,
+        996
+      ],
+      "source_trim": [
+        14,
+        26,
+        211,
+        197
+      ],
+      "sha256": "13d3fa36e77266dbbbd35b2d724857b681e726f4b2680dba685792cf5dd0c23f",
+      "atlas_rect": [
+        573,
+        823,
+        213,
+        187
+      ]
+    },
+    {
+      "id": 16,
+      "name": "travel_blanket_roll",
+      "file": "sprites/16_travel_blanket_roll.png",
+      "width": 234,
+      "height": 184,
+      "pivot_pixels": [
+        117,
+        176
+      ],
+      "source_cell": [
+        752,
+        779,
+        1024,
+        1005
+      ],
+      "source_trim": [
+        16,
+        29,
+        234,
+        197
+      ],
+      "sha256": "59788b673351d4e19fe5c48e1856bc821322c3942905ae81a14505ebf7543f5c",
+      "atlas_rect": [
+        835,
+        825,
+        234,
+        184
+      ]
+    },
+    {
+      "id": 17,
+      "name": "strapped_map_tube",
+      "file": "sprites/17_strapped_map_tube.png",
+      "width": 246,
+      "height": 172,
+      "pivot_pixels": [
+        123,
+        164
+      ],
+      "source_cell": [
+        0,
+        1014,
+        269,
+        1213
+      ],
+      "source_trim": [
+        30,
+        26,
+        260,
+        182
+      ],
+      "sha256": "236c2e2ac8be6dd3c5a4156cd5b7564eab528580f99032e1e351acf043c33bf7",
+      "atlas_rect": [
+        13,
+        1093,
+        246,
+        172
+      ]
+    },
+    {
+      "id": 18,
+      "name": "old_camera_bag",
+      "file": "sprites/18_old_camera_bag.png",
+      "width": 229,
+      "height": 202,
+      "pivot_pixels": [
+        114,
+        194
+      ],
+      "source_cell": [
+        269,
+        996,
+        506,
+        1229
+      ],
+      "source_trim": [
+        7,
+        20,
+        220,
+        206
+      ],
+      "sha256": "f85a2165a6a0d2579131eb68fe7e25bbb0b63342fd002f8d179c34725d27afae",
+      "atlas_rect": [
+        293,
+        1078,
+        229,
+        202
+      ]
+    },
+    {
+      "id": 19,
+      "name": "shoe_shine_box",
+      "file": "sprites/19_shoe_shine_box.png",
+      "width": 220,
+      "height": 217,
+      "pivot_pixels": [
+        110,
+        209
+      ],
+      "source_cell": [
+        506,
+        996,
+        748,
+        1234
+      ],
+      "source_trim": [
+        17,
+        18,
+        221,
+        219
+      ],
+      "sha256": "e41a5c302a966baee7aba520ccb19c831a1e9c6a9874f64f0f1e94ab96b36992",
+      "atlas_rect": [
+        570,
+        1070,
+        220,
+        217
+      ]
+    },
+    {
+      "id": 20,
+      "name": "locked_valise",
+      "file": "sprites/20_locked_valise.png",
+      "width": 231,
+      "height": 185,
+      "pivot_pixels": [
+        115,
+        177
+      ],
+      "source_cell": [
+        748,
+        1005,
+        1024,
+        1222
+      ],
+      "source_trim": [
+        22,
+        30,
+        237,
+        199
+      ],
+      "sha256": "d2aedfc147695e7f8a081be03cd83482e6fb0601a944f61fadf242465491a0e6",
+      "atlas_rect": [
+        836,
+        1086,
+        231,
+        185
+      ]
+    },
+    {
+      "id": 21,
+      "name": "portable_gramophone_case",
+      "file": "sprites/21_portable_gramophone_case.png",
+      "width": 225,
+      "height": 262,
+      "pivot_pixels": [
+        112,
+        254
+      ],
+      "source_cell": [
+        0,
+        1213,
+        284,
+        1536
+      ],
+      "source_trim": [
+        45,
+        18,
+        254,
+        264
+      ],
+      "sha256": "df75c286cdb258dd7de006f2ecb849bb7525f2d5ee0d895cf6bd57f38fea74c6",
+      "atlas_rect": [
+        23,
+        1310,
+        225,
+        262
+      ]
+    },
+    {
+      "id": 22,
+      "name": "folded_railway_map",
+      "file": "sprites/22_folded_railway_map.png",
+      "width": 224,
+      "height": 214,
+      "pivot_pixels": [
+        112,
+        206
+      ],
+      "source_cell": [
+        284,
+        1229,
+        547,
+        1536
+      ],
+      "source_trim": [
+        31,
+        27,
+        239,
+        225
+      ],
+      "sha256": "5e2d628bd9da8d272f26562cf0ff7cdf0ac3c32c0d503bb7ebc9fb4ec630f3b4",
+      "atlas_rect": [
+        296,
+        1334,
+        224,
+        214
+      ]
+    },
+    {
+      "id": 23,
+      "name": "brass_desk_lamp",
+      "file": "sprites/23_brass_desk_lamp.png",
+      "width": 174,
+      "height": 230,
+      "pivot_pixels": [
+        87,
+        222
+      ],
+      "source_cell": [
+        547,
+        1234,
+        765,
+        1536
+      ],
+      "source_trim": [
+        24,
+        21,
+        182,
+        235
+      ],
+      "sha256": "ffc3236a2319aff9fadc7b565ec644aaf5b0f4426c01d41a6826ea8bdedf2f2b",
+      "atlas_rect": [
+        593,
+        1326,
+        174,
+        230
+      ]
+    },
+    {
+      "id": 24,
+      "name": "abandoned_walking_stick",
+      "file": "sprites/24_abandoned_walking_stick.png",
+      "width": 187,
+      "height": 260,
+      "pivot_pixels": [
+        93,
+        252
+      ],
+      "source_cell": [
+        765,
+        1222,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        37,
+        18,
+        208,
+        262
+      ],
+      "sha256": "67004c27080857ffab2ee357aa78b74702d151e475b0c2c3b9037c5820e539c6",
+      "atlas_rect": [
+        858,
+        1311,
+        187,
+        260
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_timber_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_timber_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_timber_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [
+    {
+      "tile": "wall_accent_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "wall_window_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "wall_doorway_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 5
+    }
+  ],
+  "fixtures": [
+    {
+      "tile": "door_closed_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "corner_pilaster",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_luggage_sorting_counter.png",
+      "u": 0.7,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.519481,
+      "screen_anchor": [
+        464,
+        256
+      ]
+    },
+    {
+      "file": "sprites/03_stacked_suitcase_cabinet.png",
+      "u": 0.8,
+      "v": 3.0,
+      "display_width": 125,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.606796,
+      "screen_anchor": [
+        329,
+        330
+      ]
+    },
+    {
+      "file": "sprites/02_brass_luggage_trolley.png",
+      "u": 4.4,
+      "v": 0.75,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.588235,
+      "screen_anchor": [
+        704,
+        373
+      ]
+    },
+    {
+      "file": "sprites/05_porter_stool.png",
+      "u": 0.8,
+      "v": 4.6,
+      "display_width": 62,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.394904,
+      "screen_anchor": [
+        227,
+        381
+      ]
+    },
+    {
+      "file": "sprites/04_leather_trunk_table.png",
+      "u": 3.8,
+      "v": 3.0,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.462185,
+      "screen_anchor": [
+        521,
+        426
+      ]
+    },
+    {
+      "file": "sprites/08_wicker_travel_basket.png",
+      "u": 1.9,
+      "v": 5.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.233184,
+      "screen_anchor": [
+        272,
+        429
+      ]
+    },
+    {
+      "file": "sprites/09_leather_suitcase.png",
+      "u": 5.0,
+      "v": 2.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.242991,
+      "screen_anchor": [
+        662,
+        432
+      ]
+    },
+    {
+      "file": "sprites/07_round_hatbox.png",
+      "u": 2.8,
+      "v": 4.5,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.278075,
+      "screen_anchor": [
+        361,
+        442
+      ]
+    },
+    {
+      "file": "sprites/10_steamer_trunk.png",
+      "u": 3.5,
+      "v": 5.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.208835,
+      "screen_anchor": [
+        374,
+        480
+      ]
+    },
+    {
+      "file": "sprites/06_umbrella_stand.png",
+      "u": 4.8,
+      "v": 4.5,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.351351,
+      "screen_anchor": [
+        489,
+        506
+      ]
+    }
+  ],
+  "prop_pack": "midnight_lost_and_found_lost_luggage_sprites",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}

@@ -1,0 +1,466 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [
+    {
+      "tile": "wall_accent_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "wall_window_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "wall_doorway_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 5
+    }
+  ],
+  "fixtures": [
+    {
+      "tile": "door_closed_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "corner_pilaster",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_toy_repair_workbench.png",
+      "u": 0.7,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.524017,
+      "screen_anchor": [
+        464,
+        256
+      ]
+    },
+    {
+      "file": "sprites/03_dollhouse_cabinet.png",
+      "u": 0.8,
+      "v": 3.0,
+      "display_width": 125,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.606796,
+      "screen_anchor": [
+        329,
+        330
+      ]
+    },
+    {
+      "file": "sprites/05_child_rocking_chair.png",
+      "u": 0.8,
+      "v": 4.6,
+      "display_width": 62,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.314721,
+      "screen_anchor": [
+        227,
+        381
+      ]
+    },
+    {
+      "file": "sprites/04_wooden_play_table.png",
+      "u": 3.8,
+      "v": 3.0,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.474138,
+      "screen_anchor": [
+        521,
+        426
+      ]
+    },
+    {
+      "file": "sprites/08_wooden_rocking_horse.png",
+      "u": 1.9,
+      "v": 5.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.213992,
+      "screen_anchor": [
+        272,
+        429
+      ]
+    },
+    {
+      "file": "sprites/09_tin_robot.png",
+      "u": 5.0,
+      "v": 2.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.329114,
+      "screen_anchor": [
+        662,
+        432
+      ]
+    },
+    {
+      "file": "sprites/07_patched_teddy_bear.png",
+      "u": 2.8,
+      "v": 4.5,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.251208,
+      "screen_anchor": [
+        361,
+        442
+      ]
+    },
+    {
+      "file": "sprites/10_clockwork_duck.png",
+      "u": 3.5,
+      "v": 5.0,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.258706,
+      "screen_anchor": [
+        374,
+        480
+      ]
+    },
+    {
+      "file": "sprites/06_toy_chest.png",
+      "u": 4.8,
+      "v": 4.5,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.238532,
+      "screen_anchor": [
+        489,
+        506
+      ]
+    },
+    {
+      "file": "sprites/02_toy_display_cupboard.png",
+      "u": 0.48,
+      "v": 0.88,
+      "display_width": 30,
+      "layer": 2,
+      "lift": 88,
+      "scale": 0.153846,
+      "screen_anchor": [
+        444,
+        164
+      ]
+    }
+  ],
+  "prop_pack": "midnight_lost_and_found_forgotten_toys_sprites",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}
