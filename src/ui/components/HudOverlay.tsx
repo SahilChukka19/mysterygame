@@ -148,19 +148,19 @@ export function HudOverlay({ mission }: HudOverlayProps) {
 
         {/* Active Timed / Security Challenge HUD */}
         {challengeHud?.active && (
-          <div className="pointer-events-auto mx-auto flex w-full max-w-2xl items-center justify-between gap-4 rounded-sm border border-[#c97f4c]/60 bg-[#0d1117]/95 px-5 py-3 shadow-xl">
+          <div className="pointer-events-auto mx-auto flex w-full max-w-2xl items-center justify-between gap-4 rounded-sm border border-[#c97f4c]/70 bg-[#0d1117]/95 px-5 py-3.5 shadow-xl">
             <div className="flex items-center gap-3">
               <Timer
-                className={`h-5 w-5 ${
-                  challengeHud.failed ? 'text-[#d96b6b]' : 'text-[#d4a259]'
+                className={`h-5 w-5 shrink-0 ${
+                  challengeHud.failed ? 'text-[#d96b6b]' : 'text-[#ffd866]'
                 }`}
               />
               <div>
-                <div className="font-mono-code text-xs font-semibold tracking-wider text-[#f5efe6]">
+                <div className="font-mono-code text-sm font-semibold tracking-wider text-[#f5efe6]">
                   {challengeHud.title} · ({challengeHud.completedCount}/
                   {challengeHud.totalCount})
                 </div>
-                <div className="text-xs text-[#b8c1cd]">{challengeHud.statusText}</div>
+                <div className="mt-0.5 text-sm text-[#d4dde8]">{challengeHud.statusText}</div>
               </div>
             </div>
 
@@ -171,13 +171,13 @@ export function HudOverlay({ mission }: HudOverlayProps) {
                   soundManager.play('ui_click');
                   gameEvents.emit('scene:restart-challenge');
                 }}
-                className="flex cursor-pointer items-center gap-1.5 rounded-sm border border-[#d4a259] bg-[#d4a259]/20 px-3.5 py-1.5 font-mono-code text-xs text-[#f5efe6] uppercase hover:bg-[#d4a259] hover:text-[#0b0f14]"
+                className="flex cursor-pointer items-center gap-1.5 rounded-sm border border-[#d4a259] bg-[#d4a259]/20 px-4 py-2 font-mono-code text-xs font-semibold text-[#f5efe6] uppercase hover:bg-[#d4a259] hover:text-[#0b0f14]"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 <span>Retry</span>
               </button>
             ) : (
-              <div className="font-mono-code text-2xl font-bold text-[#d4a259]">
+              <div className="font-mono-code text-2xl font-bold text-[#ffd866]">
                 {challengeHud.secondsLeft}s
               </div>
             )}
@@ -188,9 +188,9 @@ export function HudOverlay({ mission }: HudOverlayProps) {
         {statusBanner && (
           <div
             onClick={() => showStatusBanner(null)}
-            className="pointer-events-auto mx-auto cursor-pointer rounded-sm border border-[#d4a259]/50 bg-[#0b1016]/95 px-5 py-2.5 font-mono-code text-xs tracking-wider text-[#ecd6b0] shadow-lg"
+            className="pointer-events-auto mx-auto cursor-pointer rounded-sm border border-[#d4a259]/60 bg-[#0b1016]/95 px-5 py-2.5 font-mono-code text-sm tracking-wider text-[#f5e3bf] shadow-lg"
           >
-            {statusBanner} <span className="ml-2 text-[#7e8a99]">[DISMISS]</span>
+            {statusBanner} <span className="ml-2 text-xs text-[#9aa5b4]">[CLICK TO DISMISS]</span>
           </div>
         )}
       </div>
@@ -199,14 +199,14 @@ export function HudOverlay({ mission }: HudOverlayProps) {
       {!activeDialogue && !activePuzzle && (
         <div className="flex flex-col gap-3">
           {canAdvance && nextMission && (
-            <div className="pointer-events-auto mx-auto flex items-center gap-4 rounded-sm border border-[#7cc2a1]/60 bg-[#0b1314]/95 px-5 py-3 shadow-[0_12px_40px_rgba(0,0,0,0.75)] backdrop-blur-md">
+            <div className="pointer-events-auto mx-auto flex items-center gap-4 rounded-sm border border-[#7cc2a1]/65 bg-[#0b1314]/95 px-5 py-3 shadow-[0_12px_40px_rgba(0,0,0,0.75)] backdrop-blur-md">
               <div className="flex items-center gap-2.5">
-                <CheckCircle2 className="h-5 w-5 text-[#7cc2a1]" />
+                <CheckCircle2 className="h-5 w-5 shrink-0 text-[#7cc2a1]" />
                 <div>
-                  <div className="font-mono-code text-[10px] tracking-[0.2em] text-[#7cc2a1] uppercase">
+                  <div className="font-mono-code text-xs font-semibold tracking-[0.2em] text-[#7cc2a1] uppercase">
                     {mission.chapterLabel} COMPLETE
                   </div>
-                  <div className="text-xs text-[#e6dfd3]">
+                  <div className="text-sm text-[#e6dfd3]">
                     Next lead unlocked: <span className="font-semibold">{nextMission.title}</span>
                   </div>
                 </div>
@@ -218,28 +218,82 @@ export function HudOverlay({ mission }: HudOverlayProps) {
                   soundManager.play('interact');
                   launchMission(nextMission.id);
                 }}
-                className="flex cursor-pointer items-center gap-2 rounded-sm border border-[#d4a259] bg-[#d4a259] px-4 py-2 font-mono-code text-xs font-semibold tracking-wider text-[#0b0f14] uppercase transition hover:bg-[#e8ba70]"
+                className="flex cursor-pointer items-center gap-2 rounded-sm border border-[#d4a259] bg-[#d4a259] px-4 py-2.5 font-mono-code text-xs font-semibold tracking-wider text-[#0b0f14] uppercase transition hover:bg-[#e8ba70]"
               >
                 <span>
                   Proceed to {nextMission.chapterLabel}
                 </span>
-                <ArrowRight className="h-3.5 w-3.5" />
+                <ArrowRight className="h-4 w-4" />
               </button>
             </div>
           )}
 
-          <div className="flex items-end justify-between gap-4">
-            <div className="max-w-xl rounded-sm border border-white/10 bg-[#080c12]/80 px-3.5 py-2 font-mono-code text-[11px] text-[#9aa5b4] backdrop-blur-xs">
-              <span className="text-[#d4a259]">OBJECTIVE:</span>{' '}
-              <span className="text-[#e6dfd3]">{mission.objectiveSummary}</span>
-              <span className="mx-2 text-white/20">|</span>
-              <span>WASD · SPACE/E · I · M · ESC</span>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="pointer-events-auto max-w-3xl rounded-sm border border-[#d4a259]/35 bg-[#080c12]/90 px-4 py-3 shadow-[0_12px_36px_rgba(0,0,0,0.75)] backdrop-blur-md">
+              <div className="text-sm leading-snug sm:text-[15px]">
+                <span className="font-mono-code text-xs font-bold tracking-[0.16em] text-[#ffd866] uppercase sm:text-sm">
+                  OBJECTIVE:{' '}
+                </span>
+                <span className="font-medium text-[#f5efe6]">{mission.objectiveSummary}</span>
+              </div>
+
+              <div className="mt-1.5 text-xs leading-snug text-[#cbd4e0] sm:text-sm">
+                Walk near bright{' '}
+                <span className="inline-flex h-4 w-4 items-center justify-center rounded-xs bg-[#ffd866]/20 font-mono-code text-sm font-bold text-[#ffd866]">
+                  +
+                </span>{' '}
+                markers and press{' '}
+                <kbd className="rounded-xs border border-[#ffd866]/50 bg-[#ffd866]/15 px-1.5 py-0.5 font-mono-code text-xs font-semibold text-[#ffd866]">
+                  E
+                </kbd>{' '}
+                or{' '}
+                <kbd className="rounded-xs border border-[#ffd866]/50 bg-[#ffd866]/15 px-1.5 py-0.5 font-mono-code text-xs font-semibold text-[#ffd866]">
+                  SPACE
+                </kbd>{' '}
+                to inspect clues &amp; terminals.
+              </div>
+
+              <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-white/10 pt-2 font-mono-code text-xs text-[#dce3ec] sm:text-[13px]">
+                <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#ffd866]">
+                    WASD / Arrows
+                  </kbd>
+                  <span>Move</span>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#ffd866]">
+                    E / Space
+                  </kbd>
+                  <span>Inspect</span>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#7ea8be]">
+                    I
+                  </kbd>
+                  <span>Gear</span>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#7ea8be]">
+                    M
+                  </kbd>
+                  <span>Map</span>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#c7cfd9]">
+                    ESC
+                  </kbd>
+                  <span>Pause</span>
+                </span>
+              </div>
             </div>
 
             {interactPrompt.visible && (
-              <div className="rounded-sm border border-[#d4a259]/75 bg-[#080c12]/92 px-4 py-2 font-mono-code text-xs tracking-[0.14em] text-[#f4ede2] shadow-[0_0_20px_rgba(212,162,89,0.2)]">
-                PRESS <span className="font-semibold text-[#d4a259]">[SPACE / E]</span>{' '}
-                — <span className="uppercase">{interactPrompt.label}</span>
+              <div className="rounded-sm border-2 border-[#ffd866] bg-[#080c12]/95 px-5 py-3 font-mono-code text-sm font-semibold tracking-[0.12em] text-[#f5efe6] shadow-[0_0_28px_rgba(255,216,102,0.3)] sm:text-base">
+                PRESS{' '}
+                <span className="rounded-xs bg-[#ffd866]/20 px-2 py-0.5 text-[#ffd866]">
+                  SPACE / E
+                </span>{' '}
+                TO INSPECT — <span className="uppercase">{interactPrompt.label}</span>
               </div>
             )}
           </div>

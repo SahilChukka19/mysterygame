@@ -70,7 +70,7 @@ export function CipherPuzzle() {
     <PuzzleModalShell
       code="CHAPTER 01 // SUBSTITUTION CIPHER"
       title="Field Notebook — Caesar Shift"
-      subtitle="Decode the intercepted heading using a Caesar shift of 3."
+      subtitle="Drag the Caesar Decoder Wheel slider until the green preview forms real English words, then click Verify Cipher."
       hint={hint}
       onClose={closePuzzle}
     >
@@ -139,7 +139,7 @@ export function CipherPuzzle() {
 
           <div className="rounded-sm border border-white/10 bg-[#10161f] p-4">
             <div className="flex items-center justify-between">
-              <label className="font-mono-code text-xs tracking-wider text-[#b7c0cc] uppercase">
+              <label className="font-mono-code text-sm font-semibold tracking-wider text-[#dce3ec] uppercase">
                 Caesar Decoder Wheel (Shift Back: {shift})
               </label>
               <button
@@ -159,13 +159,13 @@ export function CipherPuzzle() {
               onChange={(e) => handleShiftChange(Number(e.target.value))}
               className="mt-3 w-full accent-[#d4a259]"
             />
-            <div className="mt-2 font-mono-code text-sm tracking-[0.2em] text-[#ece5d9]">
-              PREVIEW: <span className="text-[#7cc2a1]">{preview}</span>
+            <div className="mt-2 font-mono-code text-base tracking-[0.2em] text-[#ece5d9]">
+              PREVIEW: <span className="font-semibold text-[#7cc2a1]">{preview}</span>
             </div>
           </div>
 
           <div>
-            <label className="block font-mono-code text-[11px] tracking-[0.18em] text-[#8d98a7] uppercase">
+            <label className="block font-mono-code text-xs font-semibold tracking-[0.18em] text-[#cbd4e0] uppercase">
               Decoded Destination
             </label>
             <input

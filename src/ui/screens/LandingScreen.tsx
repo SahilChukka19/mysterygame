@@ -163,24 +163,34 @@ export function LandingScreen() {
             )}
           </div>
 
-          <div className="mt-10 grid grid-cols-3 gap-6 border-t border-white/10 pt-6 font-mono-code text-xs text-[#8d98a7]">
+          <div className="mt-10 grid grid-cols-1 gap-5 border-t border-white/10 pt-6 font-mono-code sm:grid-cols-3">
             <div>
-              <div className="text-[10px] tracking-[0.2em] text-[#6d7785] uppercase">
+              <div className="text-xs tracking-[0.2em] text-[#8d98a7] uppercase">
                 STARTING LOCATION
               </div>
-              <div className="mt-1 text-[#d8d0c3]">PANVEL RESIDENCE</div>
+              <div className="mt-1.5 text-sm font-semibold text-[#e6dfd3]">
+                PANVEL RESIDENCE
+              </div>
             </div>
             <div>
-              <div className="text-[10px] tracking-[0.2em] text-[#6d7785] uppercase">
+              <div className="text-xs tracking-[0.2em] text-[#8d98a7] uppercase">
                 ESTIMATED PLAYTIME
               </div>
-              <div className="mt-1 text-[#d8d0c3]">10–15 MINUTES</div>
+              <div className="mt-1.5 text-sm font-semibold text-[#e6dfd3]">
+                10–15 MINUTES
+              </div>
             </div>
             <div>
-              <div className="text-[10px] tracking-[0.2em] text-[#6d7785] uppercase">
-                CONTROLS
+              <div className="text-xs tracking-[0.2em] text-[#8d98a7] uppercase">
+                HOW TO PLAY
               </div>
-              <div className="mt-1 text-[#d8d0c3]">WASD · SPACE/E · I · M</div>
+              <div className="mt-1.5 text-xs leading-relaxed text-[#e6dfd3] sm:text-sm">
+                <span className="font-semibold text-[#ffd866]">WASD / Arrows</span> Move ·{' '}
+                <span className="font-semibold text-[#ffd866]">E / Space</span> Inspect bright{' '}
+                <span className="font-bold text-[#ffd866]">[+]</span> clues ·{' '}
+                <span className="font-semibold text-[#7ea8be]">I</span> Gear ·{' '}
+                <span className="font-semibold text-[#7ea8be]">M</span> Map
+              </div>
             </div>
           </div>
         </motion.div>

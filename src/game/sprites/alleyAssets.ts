@@ -282,14 +282,36 @@ function createPhysicalClueTextures(scene: Phaser.Scene): void {
     g.destroy();
   }
 
-  // Tiny 2x2 discovery glint particle
+  // Bright luminous '+' marker above interactive clues and terminals
   if (!scene.textures.exists('clue-glint')) {
-    const g = scene.add.graphics();
-    g.fillStyle(0xf5d28c, 0.95);
-    g.fillRect(2, 0, 2, 6);
-    g.fillRect(0, 2, 6, 2);
-    g.generateTexture('clue-glint', 6, 6);
-    g.destroy();
+    const c = scene.textures.createCanvas('clue-glint', 36, 36);
+    if (c) {
+      const ctx = c.getContext();
+      const glow = ctx.createRadialGradient(18, 18, 2, 18, 18, 17);
+      glow.addColorStop(0, 'rgba(255, 240, 150, 0.82)');
+      glow.addColorStop(0.45, 'rgba(255, 212, 82, 0.42)');
+      glow.addColorStop(1, 'rgba(255, 196, 54, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, 36, 36);
+
+      // Subtle dark contrast backing so the '+' pops on both dark and lit surfaces
+      ctx.fillStyle = 'rgba(8, 12, 18, 0.72)';
+      ctx.fillRect(14, 4, 8, 28);
+      ctx.fillRect(4, 14, 28, 8);
+
+      // Vivid bright amber-gold '+' arms
+      ctx.fillStyle = '#ffe05c';
+      ctx.fillRect(15, 5, 6, 26);
+      ctx.fillRect(5, 15, 26, 6);
+
+      // Luminous cream-white inner highlight for high contrast
+      ctx.fillStyle = '#fffbe0';
+      ctx.fillRect(16.5, 7, 3, 22);
+      ctx.fillRect(7, 16.5, 22, 3);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(16, 16, 4, 4);
+      c.refresh();
+    }
   }
 }
 

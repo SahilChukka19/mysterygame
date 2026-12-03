@@ -1,8 +1,14 @@
-import { useState } from 'react';
-import { Volume2, Camera, ArrowRight } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Square, Volume2, Camera, ArrowRight } from 'lucide-react';
 import { soundManager } from '../../audio/soundManager';
 import { useGameStore } from '../../store/useGameStore';
 import { PuzzleModalShell } from './PuzzleModalShell';
+
+function formatSeconds(totalSeconds: number): string {
+  const mins = Math.floor(totalSeconds / 60);
+  const secs = Math.max(0, totalSeconds % 60);
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
 
 export function PrologueTransmissionModal() {
   const playerName = useGameStore((s) => s.playerName) || 'Investigator';
@@ -12,14 +18,33 @@ export function PrologueTransmissionModal() {
   const enterMap = useGameStore((s) => s.enterMap);
 
   const [audioPlayed, setAudioPlayed] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
 
-  const handlePlayRecording = () => {
-    soundManager.play('radio_static');
-    setTimeout(() => soundManager.play('clue'), 220);
+  const durationLabel = formatSeconds(soundManager.getPrologueDurationSeconds());
+
+  useEffect(() => {
+    return () => {
+      soundManager.stopPrologueTransmission();
+    };
+  }, []);
+
+  const handleToggleRecording = () => {
+    if (isPlaying) {
+      soundManager.stopPrologueTransmission();
+      setIsPlaying(false);
+      return;
+    }
+
     setAudioPlayed(true);
+    setIsPlaying(true);
+    soundManager.playPrologueTransmission(() => {
+      setIsPlaying(false);
+    });
   };
 
   const handleProceedToCh1 = () => {
+    soundManager.stopPrologueTransmission();
+    setIsPlaying(false);
     soundManager.play('success');
     markPuzzleSolved('prologue-transmission');
     closePuzzle();
@@ -27,6 +52,8 @@ export function PrologueTransmissionModal() {
   };
 
   const handleOpenMap = () => {
+    soundManager.stopPrologueTransmission();
+    setIsPlaying(false);
     soundManager.play('success');
     markPuzzleSolved('prologue-transmission');
     closePuzzle();
@@ -37,17 +64,23 @@ export function PrologueTransmissionModal() {
     <PuzzleModalShell
       code="INCOMING PACKET // 23:40 HRS"
       title="Encrypted Transmission #00"
-      subtitle={`Addressed locally to: ${playerName} · Sender: UNKNOWN`}
-      onClose={closePuzzle}
+      subtitle={`Addressed locally to: ${playerName} · Sender: UNKNOWN. Play the intercepted audio clip and examine the photo below, then proceed to Chapter 01.`}
+      onClose={() => {
+        soundManager.stopPrologueTransmission();
+        closePuzzle();
+      }}
     >
       <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
         {/* Audio Recording Attachment */}
         <div className="rounded-sm border border-white/10 bg-[#10161f] p-4">
           <div className="flex items-center justify-between">
-            <span className="font-mono-code text-[10px] tracking-[0.2em] text-[#8ea0b5] uppercase">
+            <span className="font-mono-code text-xs tracking-[0.18em] text-[#9aa5b4] uppercase">
               AUDIO ATTACHMENT
             </span>
-            <span className="font-mono-code text-[10px] text-[#d4a259]">00:09</span>
+            <span className="font-mono-code text-xs font-semibold text-[#ffd866]">
+              {isPlaying ? 'PLAYING · ' : ''}
+              {durationLabel}
+            </span>
           </div>
 
           {/* Stylized static waveform */}
@@ -56,9 +89,16 @@ export function PrologueTransmissionModal() {
               (h, idx) => (
                 <div
                   key={idx}
-                  style={{ height: `${h}%` }}
+                  style={{
+                    height: `${h}%`,
+                    animationDelay: `${idx * 65}ms`,
+                  }}
                   className={`flex-1 rounded-xs transition-all ${
-                    audioPlayed ? 'bg-[#d4a259]' : 'bg-[#364457]'
+                    isPlaying
+                      ? 'animate-pulse bg-[#ffd866]'
+                      : audioPlayed
+                        ? 'bg-[#d4a259]'
+                        : 'bg-[#364457]'
                   }`}
                 />
               ),
@@ -67,16 +107,29 @@ export function PrologueTransmissionModal() {
 
           <button
             type="button"
-            onClick={handlePlayRecording}
-            className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-sm border border-[#d4a259]/50 bg-[#d4a259]/12 py-2 font-mono-code text-xs tracking-wider text-[#f4ede2] transition hover:bg-[#d4a259] hover:text-[#0b0f14]"
+            onClick={handleToggleRecording}
+            className={`flex w-full cursor-pointer items-center justify-center gap-2 rounded-sm border py-2.5 font-mono-code text-xs font-semibold tracking-wider transition ${
+              isPlaying
+                ? 'border-[#ffd866] bg-[#ffd866]/20 text-[#fff6d6] hover:bg-[#ffd866] hover:text-[#0b0f14]'
+                : 'border-[#d4a259]/50 bg-[#d4a259]/12 text-[#f4ede2] hover:bg-[#d4a259] hover:text-[#0b0f14]'
+            }`}
           >
-            <Volume2 className="h-3.5 w-3.5" />
-            <span>{audioPlayed ? 'REPLAY RECORDING' : 'PLAY RECORDING'}</span>
+            {isPlaying ? (
+              <>
+                <Square className="h-3.5 w-3.5 fill-current" />
+                <span>STOP RECORDING</span>
+              </>
+            ) : (
+              <>
+                <Volume2 className="h-4 w-4" />
+                <span>{audioPlayed ? 'REPLAY RECORDING' : 'PLAY RECORDING'}</span>
+              </>
+            )}
           </button>
 
-          <p className="mt-3 text-xs leading-relaxed text-[#b9c3d0] italic">
-            “{playerName}, something was left behind in Mumbai. Recover it before
-            anyone else finds the coordinates. Look for the wet alley near Ballard.”
+          <p className="mt-3 text-sm leading-relaxed text-[#dce3ec] italic">
+            “Detective, something was left behind in Mumbai. Recover it before anyone
+            else finds the coordinates. Look for the wet alley near Ballard.”
           </p>
         </div>
 
@@ -115,7 +168,7 @@ export function PrologueTransmissionModal() {
             </text>
           </svg>
 
-          <p className="text-xs leading-relaxed text-[#9ba6b4]">
+          <p className="text-sm leading-relaxed text-[#cbd4e0]">
             A damp harbour backstreet under a single amber streetlamp. A shadowy figure
             stands near the wall—watching the lens.
           </p>

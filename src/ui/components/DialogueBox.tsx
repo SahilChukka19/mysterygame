@@ -59,13 +59,13 @@ export function DialogueBox() {
             </span>
           </div>
 
-          <p className="min-h-[3.25rem] text-base leading-relaxed text-[#ece5d9]">
+          <p className="min-h-[3.5rem] text-base leading-relaxed text-[#f5efe6] sm:text-lg">
             {line.text}
           </p>
 
-          <div className="mt-4 flex items-center justify-end gap-1.5 font-mono-code text-[11px] tracking-[0.18em] text-[#d4a259] uppercase">
+          <div className="mt-4 flex items-center justify-end gap-1.5 font-mono-code text-xs font-semibold tracking-[0.18em] text-[#ffd866] uppercase sm:text-sm">
             <span>{isLastLine ? 'Continue [Space / E]' : 'Next [Space / E]'}</span>
-            <ChevronRight className="h-3.5 w-3.5" />
+            <ChevronRight className="h-4 w-4" />
           </div>
         </div>
       </motion.div>

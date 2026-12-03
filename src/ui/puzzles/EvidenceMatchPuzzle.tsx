@@ -59,7 +59,7 @@ export function EvidenceMatchPuzzle() {
     <PuzzleModalShell
       code="CHAPTER 02 // EVIDENCE MATCHING"
       title="Station Anomaly — Timestamp Reconstruction"
-      subtitle="Match each Panvel Station timestamp with its corresponding evidence record."
+      subtitle="Use the clues found around Panvel Station to match each timestamp to the event that happened then."
       hint={hint}
       onClose={closePuzzle}
     >
@@ -79,7 +79,7 @@ export function EvidenceMatchPuzzle() {
                 soundManager.play('ui_click');
                 setChoices((prev) => ({ ...prev, [ts]: e.target.value }));
               }}
-              className="rounded-sm border border-white/15 bg-[#090c10] px-3 py-2 text-xs text-[#ece5d9] focus:border-[#d4a259] focus:outline-none"
+              className="rounded-sm border border-white/15 bg-[#090c10] px-3 py-2 text-sm text-[#ece5d9] focus:border-[#d4a259] focus:outline-none"
             >
               {EVENTS.map((ev) => (
                 <option key={ev.id} value={ev.id}>

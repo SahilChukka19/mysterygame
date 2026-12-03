@@ -91,7 +91,7 @@ export function ChronologyPuzzle() {
     <PuzzleModalShell
       code="CHAPTER 04 // CHRONOLOGY LOGIC PUZZLE"
       title="Evidence Timeline Verification"
-      subtitle="Arrange the investigation events in true chronological order (earliest at top)."
+      subtitle="Use the up/down arrows to arrange events from earliest at the top (1) to latest at the bottom (4), then click Confirm Chronology."
       hint={hint}
       onClose={closePuzzle}
     >
@@ -142,7 +142,7 @@ export function ChronologyPuzzle() {
 
         {solved ? (
           <div className="flex items-center justify-between rounded-sm border border-[#4e8c6f]/45 bg-[#4e8c6f]/12 p-4">
-            <span className="font-mono-code text-xs text-[#7cc2a1]">
+            <span className="font-mono-code text-sm text-[#7cc2a1]">
               TIMELINE LOGGED — Now disable the 3-node Security Override at the east
               console!
             </span>

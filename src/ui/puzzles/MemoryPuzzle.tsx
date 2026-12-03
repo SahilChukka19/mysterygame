@@ -91,7 +91,7 @@ export function MemoryPuzzle() {
     <PuzzleModalShell
       code="CHAPTER 02 // MEMORY CHALLENGE"
       title="Station Relay Locker — 5-Symbol Lock"
-      subtitle="Observe and reproduce the five-symbol authorization pattern."
+      subtitle="Watch the 5 symbols light up in order, then click them back in the same sequence."
       hint={hint}
       onClose={closePuzzle}
     >
@@ -159,7 +159,7 @@ export function MemoryPuzzle() {
         </div>
 
         {feedback && (
-          <p className="font-mono-code text-xs text-[#d4a259]">{feedback}</p>
+          <p className="font-mono-code text-sm font-medium text-[#ffd866]">{feedback}</p>
         )}
 
         {solved && (

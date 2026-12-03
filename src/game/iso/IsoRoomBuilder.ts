@@ -177,19 +177,21 @@ export function buildIsoEnvironment(
 
     let glint: Phaser.GameObjects.Image | undefined;
     if (p.interactive) {
+      const glintBaseY = y - (p.lift ?? 0) - 24;
       glint = scene.add
-        .image(x + 4, y - (p.lift ?? 0) - 16, 'clue-glint')
-        .setAlpha(0)
-        .setDepth(isoDepth(p.u, p.v, 100, (p.depthBias ?? 0) + 4));
+        .image(x, glintBaseY, 'clue-glint')
+        .setOrigin(0.5, 0.5)
+        .setAlpha(0.95)
+        .setDepth(462);
 
       scene.tweens.add({
         targets: glint,
-        alpha: { from: 0, to: 0.85 },
-        scale: { from: 0.65, to: 1.1 },
-        duration: 680,
+        alpha: { from: 0.85, to: 1 },
+        scale: { from: 0.95, to: 1.28 },
+        y: glintBaseY - 5,
+        duration: 720,
         yoyo: true,
         repeat: -1,
-        repeatDelay: 1850,
         ease: 'Sine.easeInOut',
       });
     }

@@ -71,7 +71,7 @@ export function FrequencyPuzzle() {
     <PuzzleModalShell
       code="CHAPTER 03 // FREQUENCY MATCHING"
       title="Corrupted Transmission Tuner"
-      subtitle="Align all three frequency bands until your signal overlaps the target carrier."
+      subtitle="Move the three sliders below until the amber wave aligns over the teal target wave, then click Lock Signal."
       hint={hint}
       onClose={closePuzzle}
     >
@@ -88,9 +88,9 @@ export function FrequencyPuzzle() {
             />
             <path d={playerPath} fill="none" stroke="#d4a259" strokeWidth="2" />
           </svg>
-          <div className="mt-1 flex justify-between font-mono-code text-[10px] text-[#7f8b9a]">
-            <span className="text-[#5aa397]">TARGET WAVE</span>
-            <span className="text-[#d4a259]">YOUR TUNER</span>
+          <div className="mt-1 flex justify-between font-mono-code text-xs text-[#9aa5b4]">
+            <span className="font-semibold text-[#5aa397]">TARGET WAVE</span>
+            <span className="font-semibold text-[#ffd866]">YOUR TUNER</span>
           </div>
         </div>
 
@@ -101,9 +101,9 @@ export function FrequencyPuzzle() {
             { label: 'Phase (°)', val: phase, set: setPhase },
           ].map((band) => (
             <div key={band.label} className="rounded-sm border border-white/10 bg-[#10161f] px-4 py-3">
-              <div className="flex justify-between font-mono-code text-xs text-[#c7cfd9]">
+              <div className="flex justify-between font-mono-code text-sm text-[#dce3ec]">
                 <span>{band.label}</span>
-                <span className="text-[#d4a259]">{band.val}</span>
+                <span className="font-semibold text-[#ffd866]">{band.val}</span>
               </div>
               <input
                 type="range"

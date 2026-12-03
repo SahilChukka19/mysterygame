@@ -25,21 +25,26 @@ export function PauseModal() {
           Investigation Log
         </h2>
 
-        <div className="mt-5 space-y-2 rounded-sm border border-white/10 bg-[#10161f] p-4 font-mono-code text-[11px] text-[#9aa5b4]">
-          <div>
-            <span className="text-[#d4a259]">W / A / S / D</span> — Move
+        <div className="mt-5 space-y-2.5 rounded-sm border border-[#d4a259]/25 bg-[#10161f] p-4 font-mono-code text-xs text-[#cfd7e3] sm:text-sm">
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">W A S D / Arrows</span>
+            <span>Move around scene</span>
           </div>
-          <div>
-            <span className="text-[#d4a259]">SPACE / E</span> — Interact & Inspect
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">SPACE / E</span>
+            <span>Inspect bright [+] clues &amp; terminals</span>
           </div>
-          <div>
-            <span className="text-[#d4a259]">I</span> — Inventory & Evidence
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">I</span>
+            <span>Open Inventory &amp; Evidence log</span>
           </div>
-          <div>
-            <span className="text-[#d4a259]">M</span> — World Map
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">M</span>
+            <span>Open Corridor Map</span>
           </div>
-          <div>
-            <span className="text-[#d4a259]">ESC</span> — Pause / Resume
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">ESC</span>
+            <span>Pause / Resume game</span>
           </div>
         </div>
 

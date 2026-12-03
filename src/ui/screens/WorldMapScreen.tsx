@@ -326,17 +326,17 @@ export function WorldMapScreen() {
               })}
             </svg>
 
-            <div className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-5 rounded-sm border border-white/10 bg-[#0a0f15]/90 px-4 py-2 font-mono-code text-[11px] text-[#9aa5b4]">
+            <div className="pointer-events-none absolute bottom-4 left-4 flex flex-wrap items-center gap-5 rounded-sm border border-[#d4a259]/30 bg-[#0a0f15]/92 px-4 py-2.5 font-mono-code text-xs text-[#dce3ec] sm:text-sm">
               <span className="flex items-center gap-2">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#d4a259]" />
-                ACTIVE (CLICK TO ENTER)
+                <span className="h-3 w-3 rounded-full bg-[#ffd866] shadow-[0_0_8px_#ffd866]" />
+                ACTIVE (CLICK MARKER TO ENTER)
               </span>
               <span className="flex items-center gap-2">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#4e8c6f]" />
+                <span className="h-3 w-3 rounded-full bg-[#4e8c6f]" />
                 CLEARED
               </span>
               <span className="flex items-center gap-2">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#556273]" />
+                <span className="h-3 w-3 rounded-full bg-[#556273]" />
                 LOCKED
               </span>
             </div>
@@ -379,20 +379,20 @@ export function WorldMapScreen() {
 
             <div className="space-y-4">
               <div>
-                <div className="flex items-center gap-1.5 font-mono-code text-[10px] tracking-[0.22em] text-[#d4a259] uppercase">
-                  <Radio className="h-3 w-3" />
+                <div className="flex items-center gap-1.5 font-mono-code text-xs tracking-[0.2em] text-[#ffd866] uppercase">
+                  <Radio className="h-3.5 w-3.5" />
                   <span>THE OPERATOR // DISPATCH</span>
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-[#b8c1cd]">
+                <p className="mt-2 text-sm leading-relaxed text-[#d4dde8]">
                   {selectedMission.operatorBrief}
                 </p>
               </div>
 
-              <div className="rounded-sm border border-white/10 bg-[#111722] p-4">
-                <div className="font-mono-code text-[10px] tracking-[0.2em] text-[#7e8a99] uppercase">
+              <div className="rounded-sm border border-[#d4a259]/35 bg-[#111722] p-4">
+                <div className="font-mono-code text-xs font-semibold tracking-[0.18em] text-[#ffd866] uppercase">
                   CURRENT OBJECTIVE
                 </div>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#e6dfd3]">
+                <p className="mt-2 text-sm leading-relaxed font-medium text-[#f5efe6]">
                   {selectedStatus === 'locked'
                     ? 'Complete the preceding chapter to decrypt this sector.'
                     : selectedMission.objectiveSummary}

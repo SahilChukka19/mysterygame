@@ -97,10 +97,10 @@ export class IsoLightRig {
       h.sprite.setAlpha(h.spec.alpha * mult);
     });
 
-    // Subtle discovery light pinpoints on uncollected physical clues
+    // Discovery light pinpoints on uncollected interactive props & clues
     this.clueCoords.forEach((c) => {
       if (!this.isCollected(c.id)) {
-        this.radialBrush.setScale(0.36);
+        this.radialBrush.setScale(0.52);
         this.darknessRt.erase(this.radialBrush, c.x - rtX, c.y - rtY);
       }
     });

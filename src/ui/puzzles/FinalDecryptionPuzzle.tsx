@@ -59,9 +59,10 @@ export function FinalDecryptionPuzzle() {
             <h1 className="mt-2 font-display text-4xl font-semibold text-[#f5efe6]">
               The Last Transmission
             </h1>
-            <p className="mt-1 text-sm text-[#9aa5b4]">
-              Combine findings recovered by <span className="text-[#d4a259]">{playerName}</span>{' '}
-              across Chapters 1–4 to unlock the final transmission.
+            <p className="mt-2 text-base leading-relaxed text-[#d4dde8]">
+              Use the clues in your Collected Casefile on the left (gathered by{' '}
+              <span className="font-semibold text-[#ffd866]">{playerName}</span> across
+              Chapters 1–4) to choose the 3 matching decryption keys below.
             </p>
           </div>
           <button
@@ -94,7 +95,7 @@ export function FinalDecryptionPuzzle() {
                   <div className="mt-0.5 text-xs font-semibold text-[#f2ebe0]">
                     {ev.title}
                   </div>
-                  <p className="mt-1 text-[11px] leading-relaxed text-[#98a3b2]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#b8c1cd]">
                     {ev.summary}
                   </p>
                 </div>
@@ -105,7 +106,7 @@ export function FinalDecryptionPuzzle() {
           {/* 3-Key Decryption Console */}
           <form onSubmit={handleDecrypt} className="space-y-4 md:col-span-3">
             <div className="rounded-sm border border-white/10 bg-[#10161f] p-4">
-              <label className="block font-mono-code text-[11px] tracking-[0.18em] text-[#b7c0cc] uppercase">
+              <label className="block font-mono-code text-xs font-semibold tracking-[0.16em] text-[#dce3ec] uppercase sm:text-sm">
                 1. Mumbai Notebook Caesar Shift Value (Ch. 1)
               </label>
               <select
@@ -123,7 +124,7 @@ export function FinalDecryptionPuzzle() {
             </div>
 
             <div className="rounded-sm border border-white/10 bg-[#10161f] p-4">
-              <label className="block font-mono-code text-[11px] tracking-[0.18em] text-[#b7c0cc] uppercase">
+              <label className="block font-mono-code text-xs font-semibold tracking-[0.16em] text-[#dce3ec] uppercase sm:text-sm">
                 2. Anomalous Pre-Transmission Manifest Time (Ch. 2)
               </label>
               <select
@@ -141,7 +142,7 @@ export function FinalDecryptionPuzzle() {
             </div>
 
             <div className="rounded-sm border border-white/10 bg-[#10161f] p-4">
-              <label className="block font-mono-code text-[11px] tracking-[0.18em] text-[#b7c0cc] uppercase">
+              <label className="block font-mono-code text-xs font-semibold tracking-[0.16em] text-[#dce3ec] uppercase sm:text-sm">
                 3. Beacon Trajectory Bearing (Ch. 3 & 4)
               </label>
               <select
@@ -163,7 +164,7 @@ export function FinalDecryptionPuzzle() {
             )}
 
             {attempts >= 2 && (
-              <div className="rounded-sm border border-[#d4a259]/35 bg-[#d4a259]/10 px-4 py-2.5 font-mono-code text-xs text-[#ecd6b0]">
+              <div className="rounded-sm border border-[#d4a259]/40 bg-[#d4a259]/12 px-4 py-3 font-mono-code text-sm text-[#f5e3bf]">
                 OPERATOR HINT: Shift = 3 · Anomaly Time = 22:14 HRS · Bearing = EASTWARD.
               </div>
             )}

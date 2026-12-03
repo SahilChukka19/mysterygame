@@ -27,17 +27,19 @@ export function PuzzleModalShell({
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.97 }}
         transition={{ duration: 0.2 }}
-        className="w-full max-w-2xl rounded-sm border border-[#d4a259]/40 bg-[#0b1016] shadow-[0_24px_80px_rgba(0,0,0,0.85)]"
+        className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-sm border border-[#d4a259]/40 bg-[#0b1016] shadow-[0_24px_80px_rgba(0,0,0,0.85)]"
       >
         <div className="flex items-start justify-between border-b border-white/10 px-6 py-4">
           <div>
-            <div className="font-mono-code text-[10px] tracking-[0.24em] text-[#d4a259] uppercase">
+            <div className="font-mono-code text-xs tracking-[0.22em] text-[#ffd866] uppercase">
               {code}
             </div>
-            <h2 className="mt-1 font-display text-2xl font-semibold text-[#f5efe6]">
+            <h2 className="mt-1 font-display text-2xl font-semibold text-[#f5efe6] sm:text-3xl">
               {title}
             </h2>
-            <p className="mt-0.5 text-xs text-[#9aa5b4]">{subtitle}</p>
+            <p className="mt-1.5 text-sm leading-relaxed font-medium text-[#d4dde8] sm:text-[15px]">
+              {subtitle}
+            </p>
           </div>
           {onClose && (
             <button
@@ -58,10 +60,10 @@ export function PuzzleModalShell({
           {children}
 
           {hint && (
-            <div className="mt-5 flex items-start gap-2.5 rounded-sm border border-[#d4a259]/35 bg-[#d4a259]/10 px-4 py-3 text-xs text-[#ecd6b0]">
-              <HelpCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#d4a259]" />
+            <div className="mt-5 flex items-start gap-2.5 rounded-sm border border-[#d4a259]/40 bg-[#d4a259]/12 px-4 py-3 text-sm text-[#f5e3bf]">
+              <HelpCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#ffd866]" />
               <div>
-                <span className="font-mono-code text-[10px] font-semibold tracking-wider uppercase">
+                <span className="font-mono-code text-xs font-bold tracking-wider text-[#ffd866] uppercase">
                   OPERATOR HINT:{' '}
                 </span>
                 <span>{hint}</span>

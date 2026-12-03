@@ -6,6 +6,7 @@
  * the reveal and gameplay work without 404 console errors when files are absent.
  */
 export interface AudioFileConfig {
+  prologueTransmissionVoice: string | null;
   finalVoiceRecording: string | null;
   radioStaticLoop: string | null;
   suspenseMusic: string | null;
@@ -14,6 +15,7 @@ export interface AudioFileConfig {
 }
 
 export const PRERECORDED_AUDIO_TRACKS: AudioFileConfig = {
+  prologueTransmissionVoice: '/audio/prologue_transmission.ogg',
   // Example: '/audio/final_transmission_voice.mp3'
   finalVoiceRecording: null,
   // Example: '/audio/radio_static.mp3'

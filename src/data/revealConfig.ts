@@ -19,6 +19,8 @@ export interface EditablePackingItem {
 }
 
 export const REVEAL_CONFIG = {
+  // Hardcoded birthday honoree displayed in the final reveal & invitation
+  recipientName: 'Nanu',
   // Sender identity revealed at the end of the final transmission
   senderName: '[ORGANISER / SENDER NAME TO BE PROVIDED]',
   senderRoleNote: 'The Unknown — Architect of The Last Transmission',
