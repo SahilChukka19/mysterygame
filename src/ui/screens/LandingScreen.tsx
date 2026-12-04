@@ -188,7 +188,8 @@ export function LandingScreen() {
                 <span className="font-semibold text-[#ffd866]">WASD / Arrows</span> Move ·{' '}
                 <span className="font-semibold text-[#ffd866]">E / Space</span> Inspect bright{' '}
                 <span className="font-bold text-[#ffd866]">[+]</span> clues ·{' '}
-                <span className="font-semibold text-[#7ea8be]">I</span> Gear ·{' '}
+                <span className="font-semibold text-[#d4a259]">V</span> Evidence ·{' '}
+                <span className="font-semibold text-[#7ea8be]">G</span> Gear ·{' '}
                 <span className="font-semibold text-[#7ea8be]">M</span> Map
               </div>
             </div>

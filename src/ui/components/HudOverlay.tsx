@@ -1,8 +1,10 @@
 import {
   ArrowRight,
   Briefcase,
+  Check,
   CheckCircle2,
   FileText,
+  Lock,
   Map,
   Pause,
   RotateCcw,
@@ -12,6 +14,7 @@ import {
 } from 'lucide-react';
 import { soundManager } from '../../audio/soundManager';
 import { gameEvents } from '../../bridge/gameEvents';
+import { getChapterFlowSummary } from '../../data/chapterFlow';
 import { MISSIONS } from '../../data/missions';
 import { useGameStore } from '../../store/useGameStore';
 import type { MissionDefinition } from '../../types/game';
@@ -26,6 +29,9 @@ export function HudOverlay({ mission }: HudOverlayProps) {
   const launchMission = useGameStore((s) => s.launchMission);
   const completedMissions = useGameStore((s) => s.completedMissions);
   const unlockedMissions = useGameStore((s) => s.unlockedMissions);
+  const collectedObjectIds = useGameStore((s) => s.collectedObjectIds);
+  const solvedPuzzles = useGameStore((s) => s.solvedPuzzles);
+  const completedChallenges = useGameStore((s) => s.completedChallenges);
   const evidenceCount = useGameStore((s) => s.evidence.length);
   const inventoryCount = useGameStore((s) => s.inventory.length);
   const activeDrawer = useGameStore((s) => s.activeDrawer);
@@ -39,6 +45,12 @@ export function HudOverlay({ mission }: HudOverlayProps) {
   const toggleMute = useGameStore((s) => s.toggleMute);
   const activeDialogue = useGameStore((s) => s.activeDialogue);
   const activePuzzle = useGameStore((s) => s.activePuzzle);
+
+  const flow = getChapterFlowSummary(mission.id, {
+    collectedObjectIds,
+    solvedPuzzles,
+    completedChallenges,
+  });
 
   const currentIdx = MISSIONS.findIndex((m) => m.id === mission.id);
   const nextMission = currentIdx >= 0 ? MISSIONS[currentIdx + 1] : undefined;
@@ -100,7 +112,7 @@ export function HudOverlay({ mission }: HudOverlayProps) {
               }`}
             >
               <FileText className="h-3.5 w-3.5 text-[#d4a259]" />
-              <span>EVIDENCE ({evidenceCount})</span>
+              <span>EVIDENCE [V] ({evidenceCount})</span>
             </button>
 
             <button
@@ -116,7 +128,7 @@ export function HudOverlay({ mission }: HudOverlayProps) {
               }`}
             >
               <Briefcase className="h-3.5 w-3.5 text-[#7ea8be]" />
-              <span>GEAR [I] ({inventoryCount})</span>
+              <span>GEAR [G] ({inventoryCount})</span>
             </button>
 
             <button
@@ -230,19 +242,50 @@ export function HudOverlay({ mission }: HudOverlayProps) {
 
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="pointer-events-auto max-w-3xl rounded-sm border border-[#d4a259]/35 bg-[#080c12]/90 px-4 py-3 shadow-[0_12px_36px_rgba(0,0,0,0.75)] backdrop-blur-md">
+              {/* Sequential Sector Steps Tracker */}
+              {flow.steps.length > 1 && (
+                <div className="mb-2 flex flex-wrap items-center gap-2 border-b border-white/10 pb-2">
+                  <span className="font-mono-code text-[11px] font-semibold tracking-[0.16em] text-[#9aa5b4] uppercase">
+                    SEQUENCE:
+                  </span>
+                  {flow.steps.map((step, idx) => {
+                    const isCurrent = !step.done && idx === flow.currentStepIndex;
+                    return (
+                      <div
+                        key={step.id}
+                        className={`flex items-center gap-1.5 rounded-xs border px-2 py-0.5 font-mono-code text-xs ${
+                          step.done
+                            ? 'border-[#4e8c6f]/60 bg-[#4e8c6f]/18 text-[#8fe0b8]'
+                            : isCurrent
+                              ? 'border-[#ffd866] bg-[#ffd866]/18 font-semibold text-[#ffd866]'
+                              : 'border-white/12 bg-white/5 text-[#7b8796]'
+                        }`}
+                      >
+                        {step.done ? (
+                          <Check className="h-3 w-3" />
+                        ) : !isCurrent ? (
+                          <Lock className="h-3 w-3" />
+                        ) : null}
+                        <span>Step {idx + 1}</span>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+
               <div className="text-sm leading-snug sm:text-[15px]">
                 <span className="font-mono-code text-xs font-bold tracking-[0.16em] text-[#ffd866] uppercase sm:text-sm">
                   OBJECTIVE:{' '}
                 </span>
-                <span className="font-medium text-[#f5efe6]">{mission.objectiveSummary}</span>
+                <span className="font-medium text-[#f5efe6]">{flow.currentObjectiveText}</span>
               </div>
 
               <div className="mt-1.5 text-xs leading-snug text-[#cbd4e0] sm:text-sm">
-                Walk near bright{' '}
+                Follow bright{' '}
                 <span className="inline-flex h-4 w-4 items-center justify-center rounded-xs bg-[#ffd866]/20 font-mono-code text-sm font-bold text-[#ffd866]">
                   +
                 </span>{' '}
-                markers and press{' '}
+                markers for active tasks (<Lock className="mx-0.5 -mt-0.5 inline h-3.5 w-3.5 text-[#f28585]" /> unlocks next) and press{' '}
                 <kbd className="rounded-xs border border-[#ffd866]/50 bg-[#ffd866]/15 px-1.5 py-0.5 font-mono-code text-xs font-semibold text-[#ffd866]">
                   E
                 </kbd>{' '}
@@ -250,7 +293,7 @@ export function HudOverlay({ mission }: HudOverlayProps) {
                 <kbd className="rounded-xs border border-[#ffd866]/50 bg-[#ffd866]/15 px-1.5 py-0.5 font-mono-code text-xs font-semibold text-[#ffd866]">
                   SPACE
                 </kbd>{' '}
-                to inspect clues &amp; terminals.
+                to inspect.
               </div>
 
               <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-white/10 pt-2 font-mono-code text-xs text-[#dce3ec] sm:text-[13px]">
@@ -267,8 +310,14 @@ export function HudOverlay({ mission }: HudOverlayProps) {
                   <span>Inspect</span>
                 </span>
                 <span className="flex items-center gap-1.5">
+                  <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#d4a259]">
+                    V
+                  </kbd>
+                  <span>Evidence</span>
+                </span>
+                <span className="flex items-center gap-1.5">
                   <kbd className="rounded-xs border border-white/20 bg-white/10 px-1.5 py-0.5 font-semibold text-[#7ea8be]">
-                    I
+                    G
                   </kbd>
                   <span>Gear</span>
                 </span>
@@ -287,15 +336,23 @@ export function HudOverlay({ mission }: HudOverlayProps) {
               </div>
             </div>
 
-            {interactPrompt.visible && (
-              <div className="rounded-sm border-2 border-[#ffd866] bg-[#080c12]/95 px-5 py-3 font-mono-code text-sm font-semibold tracking-[0.12em] text-[#f5efe6] shadow-[0_0_28px_rgba(255,216,102,0.3)] sm:text-base">
-                PRESS{' '}
-                <span className="rounded-xs bg-[#ffd866]/20 px-2 py-0.5 text-[#ffd866]">
-                  SPACE / E
-                </span>{' '}
-                TO INSPECT — <span className="uppercase">{interactPrompt.label}</span>
-              </div>
-            )}
+            {interactPrompt.visible &&
+              (interactPrompt.locked ? (
+                <div className="flex items-center gap-2.5 rounded-sm border-2 border-[#d96b6b]/85 bg-[#1b0c0e]/95 px-5 py-3 font-mono-code text-sm font-semibold tracking-wider text-[#f9d7d7] shadow-[0_0_24px_rgba(217,107,107,0.28)] sm:text-base">
+                  <Lock className="h-4 w-4 shrink-0 text-[#f28585]" />
+                  <span>
+                    {interactPrompt.lockReason ?? 'LOCKED — Complete current step first'}
+                  </span>
+                </div>
+              ) : (
+                <div className="rounded-sm border-2 border-[#ffd866] bg-[#080c12]/95 px-5 py-3 font-mono-code text-sm font-semibold tracking-[0.12em] text-[#f5efe6] shadow-[0_0_28px_rgba(255,216,102,0.3)] sm:text-base">
+                  PRESS{' '}
+                  <span className="rounded-xs bg-[#ffd866]/20 px-2 py-0.5 text-[#ffd866]">
+                    SPACE / E
+                  </span>{' '}
+                  TO INSPECT — <span className="uppercase">{interactPrompt.label}</span>
+                </div>
+              ))}
           </div>
         </div>
       )}

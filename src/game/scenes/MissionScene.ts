@@ -1,5 +1,9 @@
 import Phaser from 'phaser';
 import { gameEvents } from '../../bridge/gameEvents';
+import {
+  getPropFlowStatus,
+  type ChapterProgressSnapshot,
+} from '../../data/chapterFlow';
 import { MISSIONS, personalizeText } from '../../data/missions';
 import type { DialogueLine, MissionDefinition, PuzzleId } from '../../types/game';
 import {
@@ -39,6 +43,7 @@ export class MissionScene extends Phaser.Scene {
   private mission: MissionDefinition = MISSIONS[0];
   private playerName = 'Investigator';
   private collectedIds = new Set<string>();
+  private solvedPuzzles = new Set<PuzzleId>();
   private completedChallenges = new Set<'ch3-timed' | 'ch4-security'>();
 
   private isoPlayer!: IsoPlayerCharacter;
@@ -61,7 +66,7 @@ export class MissionScene extends Phaser.Scene {
   private keyE!: Phaser.Input.Keyboard.Key;
 
   private isPausedByUI = false;
-  private activePromptId?: string;
+  private activePromptKey = '';
   private lastCoordEmit = 0;
   private lastStepSfx = 0;
 
@@ -108,13 +113,14 @@ export class MissionScene extends Phaser.Scene {
     if (data?.mission) this.mission = data.mission;
     if (data?.playerName) this.playerName = data.playerName;
     this.collectedIds = new Set(data?.collectedObjectIds ?? []);
+    this.solvedPuzzles = new Set(data?.solvedPuzzles ?? []);
     this.completedChallenges = new Set(data?.completedChallenges ?? []);
 
     this.watcherSprite = undefined;
     this.watcherTriggered = false;
     this.isoWatcherPos = undefined;
     this.isPausedByUI = false;
-    this.activePromptId = undefined;
+    this.activePromptKey = '';
     this.challengeActive = false;
     this.challengeType = null;
     this.challengeTargets = [];
@@ -267,6 +273,7 @@ export class MissionScene extends Phaser.Scene {
     this.buildAtmosphere();
     this.setupControls();
     this.setupBridgeListeners();
+    this.refreshPropMarkers();
 
     this.cameras.main.fadeIn(280, 7, 10, 15);
 
@@ -379,14 +386,24 @@ export class MissionScene extends Phaser.Scene {
       }
     }
 
-    const nextId = closest?.spec.id;
-    if (nextId !== this.activePromptId) {
-      this.activePromptId = nextId;
+    const progress = this.getProgressSnapshot();
+    const flow = closest
+      ? getPropFlowStatus(this.mission.id, closest.spec.id, progress)
+      : null;
+    const isLocked = flow?.status === 'locked';
+    const nextPromptKey = closest
+      ? `${closest.spec.id}:${flow?.status ?? 'active'}:${flow?.shortLockHint ?? ''}`
+      : '';
+
+    if (nextPromptKey !== this.activePromptKey) {
+      this.activePromptKey = nextPromptKey;
       gameEvents.emit('phaser:interact-prompt', {
         visible: Boolean(closest),
         objectId: closest?.spec.id,
         label: closest?.spec.interactive?.label,
         hintKey: 'E',
+        locked: isLocked,
+        lockReason: flow?.shortLockHint,
       });
     }
 
@@ -395,7 +412,40 @@ export class MissionScene extends Phaser.Scene {
       (Phaser.Input.Keyboard.JustDown(this.keyE) ||
         Phaser.Input.Keyboard.JustDown(this.keySpace))
     ) {
+      if (isLocked) {
+        gameEvents.emit('phaser:play-sfx', { key: 'locked' });
+        gameEvents.emit('phaser:watcher-glimpse', {
+          message:
+            flow?.lockedReason ??
+            'Complete the earlier objective steps in this sector first.',
+        });
+        return;
+      }
       closest.spec.interactive?.onInteract();
+    }
+  }
+
+  private getProgressSnapshot(): ChapterProgressSnapshot {
+    return {
+      collectedObjectIds: Array.from(this.collectedIds),
+      solvedPuzzles: Array.from(this.solvedPuzzles),
+      completedChallenges: Array.from(this.completedChallenges),
+    };
+  }
+
+  private refreshPropMarkers(): void {
+    if (!this.isoEnv) return;
+    const progress = this.getProgressSnapshot();
+    for (const item of this.isoEnv.props) {
+      if (!item.glint && !item.lockMarker) continue;
+      if (item.spec.interactive?.collectible && this.collectedIds.has(item.spec.id)) {
+        item.glint?.setVisible(false);
+        item.lockMarker?.setVisible(false);
+        continue;
+      }
+      const flow = getPropFlowStatus(this.mission.id, item.spec.id, progress);
+      item.glint?.setVisible(flow.status === 'active');
+      item.lockMarker?.setVisible(flow.status === 'locked');
     }
   }
 
@@ -535,7 +585,9 @@ export class MissionScene extends Phaser.Scene {
     const doneCount = this.challengeTargets.filter((t) => t.done).length;
     if (doneCount === this.challengeTargets.length) {
       const completedType = this.challengeType!;
+      this.completedChallenges.add(completedType);
       this.endChallengeVisuals();
+      this.refreshPropMarkers();
       gameEvents.emit('phaser:challenge-hud', {
         active: false,
         title: '',
@@ -627,7 +679,9 @@ export class MissionScene extends Phaser.Scene {
     if (isoNode) {
       isoNode.sprite.setVisible(false).setActive(false);
       isoNode.glint?.setVisible(false);
+      isoNode.lockMarker?.setVisible(false);
     }
+    this.refreshPropMarkers();
 
     gameEvents.emit('phaser:play-sfx', { key: 'clue' });
     gameEvents.emit('phaser:interact-prompt', { visible: false });
@@ -707,9 +761,16 @@ export class MissionScene extends Phaser.Scene {
       gameEvents.on('scene:pause', ({ paused }) => {
         this.isPausedByUI = paused;
       }),
-      gameEvents.on('scene:sync-progress', ({ collectedIds }) => {
-        this.collectedIds = new Set(collectedIds);
-      }),
+      gameEvents.on(
+        'scene:sync-progress',
+        ({ collectedIds, solvedPuzzles, completedChallenges }) => {
+          this.collectedIds = new Set(collectedIds);
+          this.solvedPuzzles = new Set(solvedPuzzles);
+          this.completedChallenges = new Set(completedChallenges);
+          this.activePromptKey = '';
+          this.refreshPropMarkers();
+        },
+      ),
       gameEvents.on('scene:restart-challenge', () => {
         if (this.mission.id === 'ch3') this.startCh3TimedChallenge();
         if (this.mission.id === 'ch4') this.startCh4SecurityBoss();

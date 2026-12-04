@@ -313,6 +313,58 @@ function createPhysicalClueTextures(scene: Phaser.Scene): void {
       c.refresh();
     }
   }
+
+  // Distinct padlock marker above locked future-step objects
+  if (!scene.textures.exists('clue-lock')) {
+    const c = scene.textures.createCanvas('clue-lock', 36, 36);
+    if (c) {
+      const ctx = c.getContext();
+      const glow = ctx.createRadialGradient(18, 19, 2, 18, 19, 17);
+      glow.addColorStop(0, 'rgba(235, 96, 96, 0.56)');
+      glow.addColorStop(0.55, 'rgba(195, 58, 58, 0.24)');
+      glow.addColorStop(1, 'rgba(160, 36, 36, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, 36, 36);
+
+      // Dark outline backing for crisp legibility
+      ctx.strokeStyle = 'rgba(8, 12, 18, 0.88)';
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.arc(18, 15, 6, Math.PI, 0);
+      ctx.lineTo(24, 17);
+      ctx.moveTo(12, 15);
+      ctx.lineTo(12, 17);
+      ctx.stroke();
+
+      ctx.fillStyle = 'rgba(8, 12, 18, 0.88)';
+      ctx.fillRect(9, 15, 18, 15);
+
+      // Shackle
+      ctx.strokeStyle = '#ffd2d2';
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.arc(18, 15, 6, Math.PI, 0);
+      ctx.lineTo(24, 17);
+      ctx.moveTo(12, 15);
+      ctx.lineTo(12, 17);
+      ctx.stroke();
+
+      // Lock body
+      ctx.fillStyle = '#e55c5c';
+      ctx.fillRect(10, 16, 16, 13);
+      ctx.fillStyle = '#ff9c9c';
+      ctx.fillRect(10, 16, 16, 2);
+
+      // Keyhole
+      ctx.fillStyle = '#16090b';
+      ctx.beginPath();
+      ctx.arc(18, 21.5, 2.1, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillRect(17, 22, 2, 4.2);
+
+      c.refresh();
+    }
+  }
 }
 
 function createLightBrushes(scene: Phaser.Scene): void {

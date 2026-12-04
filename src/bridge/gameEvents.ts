@@ -18,6 +18,7 @@ export interface GameEventMap {
   'scene:sync-progress': {
     collectedIds: string[];
     solvedPuzzles: PuzzleId[];
+    completedChallenges: Array<'ch3-timed' | 'ch4-security'>;
   };
   'scene:restart-challenge': undefined;
 
@@ -28,6 +29,8 @@ export interface GameEventMap {
     objectId?: string;
     label?: string;
     hintKey?: 'SPACE' | 'E';
+    locked?: boolean;
+    lockReason?: string;
   };
   'phaser:dialogue': {
     title: string;

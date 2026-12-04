@@ -35,6 +35,8 @@ interface GameState {
     objectId?: string;
     label?: string;
     hintKey?: 'SPACE' | 'E';
+    locked?: boolean;
+    lockReason?: string;
   };
   playerCoords: { x: number; y: number };
   challengeHud: TimedChallengeHud | null;

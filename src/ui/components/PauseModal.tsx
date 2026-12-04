@@ -35,8 +35,12 @@ export function PauseModal() {
             <span>Inspect bright [+] clues &amp; terminals</span>
           </div>
           <div className="flex items-center justify-between gap-3">
-            <span className="font-semibold text-[#ffd866]">I</span>
-            <span>Open Inventory &amp; Evidence log</span>
+            <span className="font-semibold text-[#ffd866]">V</span>
+            <span>Open Evidence Log</span>
+          </div>
+          <div className="flex items-center justify-between gap-3">
+            <span className="font-semibold text-[#ffd866]">G / I</span>
+            <span>Open Gear &amp; Inventory</span>
           </div>
           <div className="flex items-center justify-between gap-3">
             <span className="font-semibold text-[#ffd866]">M</span>

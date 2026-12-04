@@ -5,6 +5,7 @@ import { useGameStore } from '../../store/useGameStore';
 
 export function EvidenceDrawer() {
   const activeDrawer = useGameStore((s) => s.activeDrawer);
+  const toggleDrawer = useGameStore((s) => s.toggleDrawer);
   const closeDrawer = useGameStore((s) => s.closeDrawer);
   const evidence = useGameStore((s) => s.evidence);
   const inventory = useGameStore((s) => s.inventory);
@@ -19,16 +20,39 @@ export function EvidenceDrawer() {
           transition={{ duration: 0.2, ease: 'easeOut' }}
           className="pointer-events-auto absolute top-20 right-5 bottom-16 z-30 flex w-96 flex-col rounded-sm border border-[#d4a259]/30 bg-[#0b1016]/95 shadow-2xl backdrop-blur-md"
         >
-          <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
-            <div className="flex items-center gap-2.5">
-              {activeDrawer === 'evidence' ? (
-                <FileText className="h-4 w-4 text-[#d4a259]" />
-              ) : (
-                <Briefcase className="h-4 w-4 text-[#7ea8be]" />
-              )}
-              <h2 className="font-mono-code text-xs font-semibold tracking-[0.22em] text-[#f4ede2] uppercase">
-                {activeDrawer === 'evidence' ? 'Recovered Evidence' : 'Inventory [I]'}
-              </h2>
+          <div className="flex items-center justify-between border-b border-white/10 px-4 py-3">
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.play('ui_click');
+                  if (activeDrawer !== 'evidence') toggleDrawer('evidence');
+                }}
+                className={`flex cursor-pointer items-center gap-1.5 rounded-sm border px-2.5 py-1.5 font-mono-code text-xs font-semibold tracking-wider uppercase transition ${
+                  activeDrawer === 'evidence'
+                    ? 'border-[#d4a259] bg-[#d4a259]/20 text-[#f5efe6]'
+                    : 'border-white/10 bg-[#121923] text-[#8f9aa8] hover:border-[#d4a259]/40'
+                }`}
+              >
+                <FileText className="h-3.5 w-3.5 text-[#d4a259]" />
+                <span>Evidence [V] ({evidence.length})</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.play('ui_click');
+                  if (activeDrawer !== 'inventory') toggleDrawer('inventory');
+                }}
+                className={`flex cursor-pointer items-center gap-1.5 rounded-sm border px-2.5 py-1.5 font-mono-code text-xs font-semibold tracking-wider uppercase transition ${
+                  activeDrawer === 'inventory'
+                    ? 'border-[#7ea8be] bg-[#7ea8be]/20 text-[#f5efe6]'
+                    : 'border-white/10 bg-[#121923] text-[#8f9aa8] hover:border-[#7ea8be]/40'
+                }`}
+              >
+                <Briefcase className="h-3.5 w-3.5 text-[#7ea8be]" />
+                <span>Gear [G] ({inventory.length})</span>
+              </button>
             </div>
 
             <button
@@ -37,6 +61,7 @@ export function EvidenceDrawer() {
                 soundManager.play('ui_click');
                 closeDrawer();
               }}
+              aria-label="Close drawer"
               className="cursor-pointer rounded p-1 text-[#8c97a6] transition hover:bg-white/10 hover:text-[#f4ede2]"
             >
               <X className="h-4 w-4" />

@@ -139,16 +139,28 @@ export function PlaySceneScreen() {
     gameEvents.emit('scene:sync-progress', {
       collectedIds: collectedObjectIds,
       solvedPuzzles,
+      completedChallenges,
     });
-  }, [collectedObjectIds, solvedPuzzles]);
+  }, [collectedObjectIds, solvedPuzzles, completedChallenges]);
 
-  // Global keyboard shortcuts: I (inventory), M (world map), ESC (pause)
+  // Global keyboard shortcuts: V (evidence), G / I (gear/inventory), M (world map), ESC (pause)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (activeDialogue || activePuzzle) {
         if (e.code === 'Escape' && isPaused) {
           togglePaused();
         }
+        return;
+      }
+
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT')
+      ) {
         return;
       }
 
@@ -160,7 +172,11 @@ export function PlaySceneScreen() {
         } else {
           togglePaused();
         }
-      } else if (e.code === 'KeyI' && !isPaused) {
+      } else if (e.code === 'KeyV' && !isPaused) {
+        e.preventDefault();
+        soundManager.play('ui_click');
+        toggleDrawer('evidence');
+      } else if ((e.code === 'KeyG' || e.code === 'KeyI') && !isPaused) {
         e.preventDefault();
         soundManager.play('ui_click');
         toggleDrawer('inventory');

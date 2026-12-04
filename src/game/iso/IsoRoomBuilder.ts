@@ -65,6 +65,7 @@ export interface BuiltIsoProp {
   spec: IsoPropPlacement;
   sprite: Phaser.GameObjects.Image;
   glint?: Phaser.GameObjects.Image;
+  lockMarker?: Phaser.GameObjects.Image;
 }
 
 export interface IsoEnvironmentResult {
@@ -176,6 +177,7 @@ export function buildIsoEnvironment(
     }
 
     let glint: Phaser.GameObjects.Image | undefined;
+    let lockMarker: Phaser.GameObjects.Image | undefined;
     if (p.interactive) {
       const glintBaseY = y - (p.lift ?? 0) - 24;
       glint = scene.add
@@ -194,9 +196,26 @@ export function buildIsoEnvironment(
         repeat: -1,
         ease: 'Sine.easeInOut',
       });
+
+      lockMarker = scene.add
+        .image(x, glintBaseY, 'clue-lock')
+        .setOrigin(0.5, 0.5)
+        .setAlpha(0.9)
+        .setDepth(461)
+        .setVisible(false);
+
+      scene.tweens.add({
+        targets: lockMarker,
+        alpha: { from: 0.78, to: 1 },
+        scale: { from: 0.94, to: 1.08 },
+        duration: 1150,
+        yoyo: true,
+        repeat: -1,
+        ease: 'Sine.easeInOut',
+      });
     }
 
-    props.push({ spec: p, sprite, glint });
+    props.push({ spec: p, sprite, glint, lockMarker });
   });
 
   return {
